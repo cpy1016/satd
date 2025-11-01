@@ -1,0 +1,176 @@
+Comment,Sentiment
+todo some these magic numbers probably assume line width replace with appropriate constants variables,non-negative
+parse transition description line the form pre event signature guard condition action expression pre not interpreted having any special meaning the event signature may one the formats changeevent when condition timeevent after duration callevent parameter list signalevent any string without remark the uml standard does not make distinction between the syntax callevent and signalevent both may have parameters between for simplicity and user friendliness chose for this distinction user wants parameters for signalevent then may add them the properties panels but not the diagram alternative solution would create callevent default and when editing existing event not change the type todo this function fails when the event signature contains see issue for other cases that were problem the past param trans the transition object which this string applies param the string parsed return the transition object throws parseexception when matching are found,non-negative
+rb_ary_push_m fixme whis this named push_m,non-negative
+todo make into assert once get things like blockbodynodes implicit nil,non-negative
+this method checks the timestamp each file listed the code ejbfiles code and compares them the timestamp the code jarfile code the code jarfile code timestamp more recent than each ejb file code true code returned otherwise code false code returned todo find way check the manifest file that found naming convention param ejbfiles hashtable ejb classes and other files that will added the completed jar file param jarfile jar file which will contain all the ejb classes and other files return boolean indicating whether not the code jarfile code date,non-negative
+issues resolve here which classloader should define the class there bshclassloader should define there should use reflection set non bsh classloader there one should always create bsh classloader and expose its defineclass,non-negative
+todo allow zargo profile well,non-negative
+fix bug jvms that return true false rather than true false from the type editor getastext method,non-negative
+appropriate datatype for this column the best can with what know this may not the best behavior here,negative
+this faintly ridiculous,negative
+fixme correct year calculation,non-negative
+todo should check that error has been logged,non-negative
+xxx log error throw exception,non-negative
+todo make entitypersister not depend sessionfactoryimplementor interface possible,non-negative
+provide public visibility,non-negative
+commons ioutils has equivalent methods,non-negative
+todo key can null,non-negative
+todo probably want allow the user set these sequence properties sequence settings,non-negative
+not sure whether this test needed but cost nothing put hope will reviewed anybody competent,negative
+slight hack need ensure the testclass not reset the previous call,negative
+defer argument checking,non-negative
+debug utils are static that they are reachable code that doesn necessarily have interpreter reference tracing utils the future may want allow debug trace turned per interpreter basis which case need use the parent reference some way determine the scope the command that turns off,non-negative
+todo javadoc author colin bell,non-negative
+todo what used elsewhere,non-negative
+compute which critics should active they can applied applyallcritics for given designer note setting global data the isenabled bit each critic based the needs one designer don really support more than one designer which why each designer would support more than one designer has his own agency todo should loop over simpler list critics not compoundcritics param the designer,non-negative
+the fig for permission which form dependency todo uml the import and access permissions have become packageimports with public visibility and non public visibility respectively argouml only supports the import permission currently the friend permission has been dropped also the type hierarchy has been reorganized that packageimport not subtype dependency author markus klink,non-negative
+todo not_allocatable_allocator may here but unclear how structs work with marshalling confirm behavior and ensure doing this correctly jruby,non-negative
+todo create javadocs for class,non-negative
+array valid connections the combination connecting class and node classes must exist row this list considered valid the column the connecting element the column the from element type the column the element type the column optional not given then assumed the same the from element the existence column indicates that the connection valid one direction only todo this encodes not only what legal uml but also what argouml knows how create not all legal connections are included probably should split into two pieces legal uml here and supported argouml application someplace tfm see also issue most these are subtypes relationship which includes association dependency flow generalization extend and include dependency includes binding abstraction usage and permission associationrole and associationclass are associations the remaining items link transition associationend message are non relationship types which argouml treats connections edges,non-negative
+this hack for the multiline column,negative
+see org argouml cognitive critic setheadline java lang string set the locale specific text for the critic headline the one liner that appears the pane and the critic description the detailed explanation that appears the tab the details pane mvw maybe can make part the constructor cruml fixme why override nobody uses,negative
+this kludge deal with enumerators which crash the doswitch,negative
+gets the location external commandline tool todo test this method param toolid tool return location tool,non-negative
+silly bug workaround you look the above code __x note that restore the saved caret position first then __x scroll the saved location however the caret changing __x can itself result scrolling different location than __x what was saved and since movecaretposition calls __x updatebrackethighlight the bracket highlight out __x bounds calculation will rely different set physical __x first last lines than what will end with eventually __x instead confusing the user with status messages that __x appear random when switching buffers simply hide the __x message altogether,negative
+todo this logic may well worth moving into the model component provide similar grid the connectionsgrid,non-negative
+yow this still ugly,negative
+skip header bytes maybe should check they valid not,non-negative
+todo add the notion enabled filters the cachekey differentiate filtered collections from non filtered,non-negative
+hack sticking first interpreter that resolves this see comments type instance variable,negative
+temporary fix allow default protocol changed,non-negative
+don know what otherwise,non-negative
+todo merge into one method,negative
+something very wrong here,negative
+fixme set callconfiguration for this,non-negative
+todo this work should deferred until actually needed for display,non-negative
+todo fix the space above,non-negative
+output stream that compresses into the bzip format without the file header chars into another stream todo update bzip author href mailto keiron aftexsw com keiron liddle,non-negative
+fixme don use rubyio for this,non-negative
+windows bug workaround case yes confirm was shown,negative
+todo check there actual definition elemnents when ref defined,non-negative
+todo when the earliest version supported include the following line here scrollpane setwheelscrollingenabled true the scroll wheel function important for ease use but the setwheelscrollingenabled function not available java,non-negative
+todo create exception for this,non-negative
+todo should this deprecated efficient internals should deal with rubyhash directly,negative
+there are multiple variables declaration separate this variable fragment into separate declaration,non-negative
+todo this one the ugliest and most fragile pieces code hibernate,negative
+todo add test methods here the name must begin with test for example,non-negative
+todo non strict option,non-negative
+kludge make everything work when rows returned,negative
+todo this creates dependency the critics subsystem need generic way for modules including our internal subsystems request addition actions the popup menu tfm,non-negative
+todo provide proper name,negative
+houston have problem,negative
+todo this comment still relevant fixme need use saxsource the source for the transform can plug our own entity resolver,non-negative
+determines the figedge currently connected the correct fignodes not the edges the correct fignodes set and the edge rerouted typically this used when user has amended from the property panel relationship from one model element another and the graph needs react that change the participant association end changed calls helper method layoutthistoself avoid this edge disappearing the new source and dest are the same node todo this method called far too frequently should only called when specific event received seems currently called whenever any event received from the owner return boolean whether not the update was sucessful,negative
+make use the default visibility which public todo centralise this knowledge see org argouml uml diagram abstractactionradiomenuitem valueoftarget java lang object,non-negative
+todo copied from umldiagramrenderer get the fignode from the given layer that represents the given model element the fignode portion association class returned preference the figedge portion fignode found then figedge searched for and the fignode that acts its edge port returned param lay the layer containing the fig param modelelement the model element find presentation for return the fignode presentation the model element,non-negative
+method broken anyway,negative
+todo maybe should stop first find highest priority,non-negative
+none the others are ever meant removed retarded this needs fixed eventually for plugins might want weird stuff jedit,negative
+todo want friend stereotypes too model getextensionmechanismshelper hasstereotype permission modelmanagementhelper friend_stereotype,non-negative
+fixme this function needs documentation return boolean param xmlelement,non-negative
+hack alert attempt work around ghost impliedfromelements that occasionally show between the actual things being joined this consistently occurs from index nodes least against many many not sure there are other conditions essentially look ahead the next fromelement that actually writes something the sql,negative
+guess this can happen result bad file read this case would better replace the incorrect value with anything valid the default value for the property but for the time being just prefer aware any problems occuring here most likely programming errors bail out note can bail out newly create elements have blank values and must get the defaults also when loading previous versions jmeter test scripts some values may not right and should get default values todo review this and possibly change,negative
+todo split into inherited attr critic and local attr critic,non-negative
+__x __x __x __x todo find out why __x __x __x __x kludge for some reason not able get the sheet __x __x __x __x size correctly always displays with size that causes __x __x __x __x the sub panels have their scrollbars showing add bit __x __x __x __x increase the size the panel the scrollbars __x __x __x __x are not displayed __x __x __x __x,negative
+todo attempt move the following code gef,non-negative
+todo currently broken for unique key references does not detect change unique key property the associated object the owner the association not the owner the,negative
+the following only works swingutilities getroot table returns and instanceof basemdiparentframe swingtuilities getroot table returns and instance dialog frame then other code must used,non-negative
+create entities fixme these methods should defined,non-negative
+todo plugin supports only the main session window,non-negative
+fixme better ask the renderer instead datasetutilities,non-negative
+need add tests for the following aggregationkind changeablekind messagedirectionkind orderingkind parameterdirectionkind pseudostatekind scopekind visibilitykind,non-negative
+window that displays exception the user can handle any other way todo this has been partly converted generic error dialog rather than something specific exceptions this should renamed when that process complete,non-negative
+todo check the return value here,non-negative
+todo should class implement samplelistener,non-negative
+todo handle situation when astjnode removed compilationunit null,non-negative
+does not appear used,non-negative
+todo may want restrict the list parameters which conform the following wfr parameter type ofstype parameter kind and ofstype allsupertypes includes type parameter kind out parameter kind return and type allsupertypes includes ofstype parameter kind inout and ofstype allsupertypes includes type type allsupertypes includes ofstype,non-negative
+fixme the renderer interface doesn have the drawdomainline method have rely the renderer being subclass abstractxyitemrenderer which lame,negative
+todo need some way driving this from panel xml rather than hard coded test,negative
+spaces todo not sure but perhaps should exclude abstract denormalized tables,non-negative
+fixme create attrreadermethod attrwritermethod for faster attr access,non-negative
+todo remove,non-negative
+xxx add exceptions,non-negative
+todo don require pop,non-negative
+todo distinguish between deferred resolution and things which are unresolved end load and should reported user,non-negative
+todo draws the interval marker with effect,non-negative
+"which generate intno the specified message, which the predecessor of the given message has only one successor, then the string representation of the given integer of the predecessor of the given message return more than one successor, then this case parallel execution messages message and message simultaneously within the activation are therefore this case use syntax, as this means that the first successor the ordered list successors, which have more than one entry, the postfix the second etc. Todo document extraordinary behavior param umlmessage the uml message object generate the sequence number for param umlprecessor the instant predecessor message uml object, which has the specified message successor param position, the integer position returns the specified message within its sequence returns the generated sequence expression string null the specified message was null",non-negative
+Worries about proxies maybe a little exaggeration here,negative
+todo should take some measures to get the signature valid html,non-negative
+These claims should separate the tests.,non-negative
+the call here will find the result desperate fight place where the components of the split had not height someone knows better way to say appreciate all the advice Gerdwagner user sourceforge net,negative
+todo make this handle multiple collection rolls,non-negative
+cast int required dimension setsize double double appears all jdk,negative
+Errors very important get the uri from the URL and not simply new file url getfile the case where the path contains spaces they get coded the string returned from the URL getfile Java file knows how to deal with them replace them with spaces and the resulting file does not render existant,non-negative
+stupid scrollbar policy attempt work to bugs the people have seen with ibm jdk sep,negative
+"These class models of designers, the complex design some application domain and needs continuous feedback help to make good design decisions strongly in this area needs work especially central idea argo strongly currently hard coded almost everything that is configurable the todolist depending on this class each designer has his todolist each designer has his own agency that hears the only class that all critics know this class property changes by designers can create todo elements such as the critics therefore the designer implements the poster interface to do gives strong dependency cycle between agency and designer they must either break into a class separated otherwise with interface the cycle of designers Singleton will almost every single part of the critic subsystem create strong coupling while tfm author Jason Robbins",negative
+xxx what the following should do javadoc execute executable null,non-negative
+Move argument check,non-negative
+must have reached the reporting limit for margin errors otherwise the slot can miss also need to check not have already hit the window,non-negative
+todo without the zero control the following npe throws many times when from figgemodel element modelchanged must think about,non-negative
+todo this method appears used,non-negative
+todo should be this renamed Cloc something more appropriate than watch,negative
+todo move ioutilities see net sourceforge squirrel_sql client updateutil createzipfile filewrapper filewrapper,non-negative
+works depending on the compression engine used compressed bytes can distinguish false errors would claimtrue file content Mismatch file_utils contentequats project resolvefile expected asf logo huge tar project resolvefile asf logo huge tar,negative
+todo methods still for getclassname todo method for newinstance with reverse classloader,non-negative
+"__x _note The command code bsh should probably not need __x _scope the namespace that imported the command, probably __x _needs integrated into the namespace",non-negative
+"get value from current scope one its captured scopes fixme block variables are not being primed nil need null check where to be prime them them before correct them correct correct back param offset zero indexed value that represent where variable lives param depth , how many detected scopes should return the value here after this variable",non-negative
+todo work progress here allow multiple details discs with different content Bob Tarling,non-negative
+This refactoring depends on the following api methods getcreatetablesql,non-negative
+This is really necessary to do,negative
+Ignore Bean is registered todo why bothers the,negative
+todo mvw this must rethink rework have the following questions why not search for stereotype the namespace with properties and only create new stereotype is actually used why it does not getstereotype string name string baseclass edited mst,negative
+todo Adding and deleting unsupported non nls,non-negative
+this event directs the tree model param element the model element added todo this should want public components to inform the explorer changes should send events,non-negative
+the uml metamodel mof cmof model Want nodes with tag ownmember attribute xmi type cmof class todo this code untested tfm,non-negative
+Hack workaround sqlquery impl dependent on key,negative
+todo break into main element types model diagram and other,non-negative
+Parents not used,non-negative
+todo check just get the first zip entry because the zip file should contain only one xmi file thn,non-negative
+know what else,non-negative
+Delete the last diagram can create new one todo as soon as mdi need to win this,non-negative
+todo just remove this Override-Fix the above tasks,non-negative
+gives all substates a few composite status contains todo link getallpossibles subverties object and link getallsubstates object are duplicates implemented for mdr is clear from the Javadoc usage whether they have different things that happen this just because one had already noticed another method param compstate the specified compositestate back all substates,non-negative
+before cascade-todo should instantiate this session persister,non-negative
+todo just noticed that mysql supports multi-bit bit column with the getobject setobject methods with byte would be valuable some point making this code bit more dbms specific,non-negative
+todo this needs work also need to hear additional removal states from classifierstate,negative
+"todo author karlpeder advise that the right thing to get height getdrawingsize straight because this should consider top and bottom edge of this print object, but the height does not seem to calculate correctly position and size karlpeder",negative
+prefix identified implementation specific class todo this should have generalized has changed every time new implementation creates tfm,non-negative
+fixme optimize for cases where false branch,non-negative
+several rows not good,negative
+todo not sure the best way with this not performant way,non-negative
+this strange don-set this the column header with the column content line,negative
+todo autor karlpeder implementation undo redo missing,non-negative
+this effectively get the same saver toxml object recorder except that the dataholder knows why it method for this the xstream class,non-negative
+todo this can chaos there is a better solution,negative
+todo formalize conversion mechanisms between Java and Rubin,non-negative
+unfortunate that the public there better way,negative
+todo this comment still relevant fixme need to use saxsource the source for the transform can plug our own entity resolver,non-negative
+"todo the type of model element used type parameter of formal requirements corresponds to the actual parameter that is replaced by later this code go limit that always as parameter that seems correct, but have no time debug now tfm",non-negative
+none of the others are ever thought removed delayed these needs finally fixed for plugins maybe strange things jedit,negative
+todo want friend stereotypes also model getextensionMechanismenhelper hatstereotype permission modelmanagementhelper friend_stereotype,non-negative
+the event fire todo examine the purpose really leave the next call link firepropertychanged string object fire the old event back the previous invocation led exception please document why not fix,negative
+These methods are based on the graph events that must replace the diagram interface model.,non-negative
+todo only fetch names and delay fetch panels until required,non-negative
+"check the error stream for problem this bit questionable since possible for processes output somewhat stderr but further processing, but without these some problems are not bad argument type messages seen from the process",negative
+java longer allowed Content length set don check see http bugs sun com bugdatabase view_bug bug_id todo any point checking the other headers,non-negative
+"todo error count needs sorted out present the statistical sampler tracks error separately would make sense to move the error number here, but this would mean that many changes even difficult the count can only decremented decremented if the success flag set this can work several times for now the statistic sampleresult that overwrites this method note that some jms sampler also create samples with sample count the transaction controller must probably change correct sample and error calculation the purpose of this work round allow minimal support for errors removed statistical batch mode",negative
+Fixme native exception expected to be used by ruby code should use real allokator otherwise class new will fail marshalling jruby,negative
+have to find clean way to put this issue,non-negative
+Header should be stored with the data non nls,non-negative
+todo requires that the tests run with activated claims that are guaranteed for all environments,non-negative
+todo protected methods these go require rework some of the mechanism,non-negative
+when trying length for longvarbinary that get the maximum length of source records the following exception exception condition data exception string data right circumcision tries to vary with data that max length back maximum length hard for now registercolumntype type longvarbinary bit,non-negative
+this event directs the tree model param element the model element changed todo this should want public components to inform the explorer changes should send events,non-negative
+get the content length says how much data read todo maybe support chunked coding then can't rely on the content length,non-negative
+redundant with designer,negative
+Strip-off drive letter checking better check file separator,non-negative
+todo could also support other flavors here image then you can drag model elements directly inserted into your word processor image,non-negative
+_note this class essentially only delegated most of its methods its _parent the setvariable indirection very small could probably _fold this functionality back into the base Namespace special case _but this has been abandoned several times as this abstraction for _now,non-negative
+todo for jfreechart this method should be the shapeutilities class,non-negative
+"todo this is probably the best hack, but works until can have different root frame setup for easy",negative
+fixme pro regionfactory class javadoc this constructor version should not param require the configuration properties,non-negative
+todo temporary to sort better guido fix iquerytokenizer sessionundertest getquerytokenizer,non-negative
+eatm jdk gives index of stringbuffer,non-negative
+sss fixme used anywhere don see calls this anywhere public operand builddasgnassignment node node ir_scope dasgnnode dasgnnode dasgnnode node getvariablecompiler signlocalvariable dasgnnode getindex dasgnnode getdepth,non-negative

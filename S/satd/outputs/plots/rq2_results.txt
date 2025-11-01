@@ -1,0 +1,15 @@
+=== 一致性分析 (Top-k, Spearman) ===
+LIME_vs_SHAP_negative: Jaccard=0.000, Spearman=-0.001
+LIME_vs_BreakDown_negative: Jaccard=0.000, Spearman=-0.063
+SHAP_vs_BreakDown_negative: Jaccard=0.000, Spearman=-0.009
+LIME_vs_SHAP_non-negative: Jaccard=0.000, Spearman=0.249
+LIME_vs_BreakDown_non-negative: Jaccard=0.000, Spearman=-0.423
+SHAP_vs_BreakDown_non-negative: Jaccard=0.000, Spearman=0.005
+
+=== 显著性差异检验 ===
+LIME_vs_SHAP_negative: t-p=0.3174, w-p=0.0000
+LIME_vs_BreakDown_negative: t-p=0.4872, w-p=0.0000
+SHAP_vs_BreakDown_negative: t-p=0.3174, w-p=0.0000
+LIME_vs_SHAP_non-negative: t-p=0.0000, w-p=0.0000
+LIME_vs_BreakDown_non-negative: t-p=0.0000, w-p=0.0000
+SHAP_vs_BreakDown_non-negative: t-p=0.0000, w-p=0.0000

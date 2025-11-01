@@ -1,0 +1,162 @@
+Comment,Sentiment
+todo more strongly typed data structure could used here,non-negative
+sss fixme this doesn preserve original order when clauses could consider preserving the order maybe not since would have sort the constants first any case for outputing jump tables certain situations add body map for emitting later,non-negative
+enebo should frogger foo work doesnt linux ruby,negative
+todo iterator filter would nice here instead the mucking around with the collection,negative
+todo does not work for entitymode dom yet,negative
+this the wrong test the remote openvms but there doesn seem way detect,negative
+todo make this final asap,non-negative
+xxx should use jcvs www ice com jcvs instead command line execution that don rely having native cvs stuff around,non-negative
+todo this must wrong,negative
+todo make the explorer listen project member property changes eliminate coupling gui,non-negative
+since columba doing its own logging handlers should not use handlers the parent logger,non-negative
+todo this first loop just count the items appears redundant tfm,negative
+todo this assumes only get set notification which isn good assumption,non-negative
+todo adjust length won fall the middle multi byte character mri sprintf uses tables modified version regex which assume some particular encoding for given installation application see regex re_mbcinit ruby this only issue the user specifies precision that causes the string truncated the same issue would arise taking substring bytelist backed rubystring,non-negative
+the plot field not tested,negative
+workaround for hang match was __x __x __x __x zero width not sure there __x __x __x __x better way handle this,negative
+sampleevent not passed jmetervariables because they don make sense for proxy recording todo this the correct threadgroup name,non-negative
+todo does not appear used,non-negative
+todo issue proposed allow any paclage return potential namespace commenting out until this reviewed and clearly accepted all,non-negative
+hack allow external control,negative
+now handle some special cases yes ugly code alert,negative
+todo document why catch this,non-negative
+todo not_allocatable_allocator probably here confirm jruby,non-negative
+author fdietz using shutdown manager wrong here because this automatically also calls the framemanager which also starts second shutdown thread this leads into two parallel shutdown thread which why sometimes config files etc get messed,negative
+todo the above statement also refreshes when are not shown erified hence not entirely correct,non-negative
+todo rubicon testkernel dies without this line cursory glance implies falsely set nil and this sets back something valid this should get fixed the same time address bug,non-negative
+three general cases check here whether render physical sql join our parent dotnode well our property reference,non-negative
+todo this method obsolete use getinputmap etc below,negative
+todo need this,non-negative
+todo return content type according the mime part the mail,non-negative
+get value from current scope one its captured scopes fixme block variables are not getting primed nil need null check those until prime them properly also add assert back param offset zero indexed value that represents where variable lives param depth how many captured scopes down this variable should set return the value here,non-negative
+parse the xml declaration pre xmldecl xml versioninfo encodingdecl sddecl versioninfo version sddecl standalone yes standalone yes encodingdecl encoding qencoding pre are also significant the code xml code and whitespace have already been read todo validate value standalone see parsetextdecl see checkencoding,non-negative
+todo this broke for subqueries statements other than selects,negative
+todo implement the entity for the annotation,non-negative
+should move separate public class and have api add listeners etc,non-negative
+todo handle multiple top level packages,non-negative
+todo add standard stereotype set open ended but predefined names include call create instantiate send,non-negative
+very important this class needs free any static references any cglib javassist classes otherwise users will always need both their classpaths matter which either they use another option here would remove the hibernate ispropertyinitialized method and have the users through the sessionfactory get this information,negative
+trim done workaround stupid oracle bug that cant handle whitespaces before,negative
+needed,non-negative
+todo handle typedefs,non-negative
+brand new collection todo array can lock objects with arrays now,non-negative
+todo addonly has been removed uml should phase out support tfm,non-negative
+todo using just the last piece the leaves the potential for name collisions two linked files have the same name different directories,non-negative
+just note starteam has status for new which implies that there item your local machine that not the repository these are the items that show not view the starteam gui one would think that would want perhaps checkin the new items not all cases steve cohen dec unfortunately the sdk doesn really work and can actually see anything with status new that why can just check out everything here without worrying about losing anything,negative
+this not very nice and quite slow,negative
+workaround for missing ability parse,non-negative
+add system property samplers can check see jmeter running nongui mode non nls todo why does create new instance,non-negative
+eatm must fix isset bits,non-negative
+todo can this happen,non-negative
+find the icon for given model element return the icon code null code there icon param value the model element todo this should not use string matching classnames this since this means that have knowledge about how the model elements are implemented outside the model component,non-negative
+tbd can come with better algorithm for choosing the default label feature,non-negative
+update the titlelabel mvw this overrules the icon set initiallly why need this,non-negative
+todo copy paste from insertrows,non-negative
+need drop constraints before dropping tables this dialect,non-negative
+fixme may intern ing more than once,non-negative
+todo should come with better name for the menu item,non-negative
+stylepanel which adds checkbox show hide the stereotype todo author mvw tigris org,non-negative
+todo hack that should removed,negative
+todo put throws clause back empty method,non-negative
+todo why does the next part not work,negative
+bug fdietz should instead,non-negative
+remember which column the rowid any can prevent editing,non-negative
+todo spring inject when this class spring bean,non-negative
+provide dummy implementations suppress download and display related resources frames images todo create better dummy displays todo suppress link somehow,non-negative
+class manage project related actions which need historically have been managed singletons todo unclear whether all these actually have managed singletons but for now just moved them from projectbrowser tfm author tom morris,non-negative
+_note this class essentially just delegates most its methods its _parent the setvariable indirection very small could probably _fold this functionality back into the base namespace special case _but this has changed few times like leave this abstraction for _now,non-negative
+todo should this use setdone todo should this use setfirst,non-negative
+todo author fdietz add proper description here,negative
+fixme not sure what the semantics transfer are cfiber definefastmethod transfer getfastoptmethod transfer,non-negative
+todo should doing anything deleted elements this throws exception remove events skip for now tfm,non-negative
+todo formulas,non-negative
+fucking gtk look and feel,negative
+todo temporary until sort out better way guido fix iquerytokenizer sessionundertest getquerytokenizer,non-negative
+xxx hypotheses qualifiers don know,non-negative
+todo should really return most specific longest match,non-negative
+fixme resolve what the hell going,negative
+create block for this iter node fixme shouldn use the current scope not actually from the same hierarchy static scopes,non-negative
+todo cache this sql,non-negative
+show new record there was cell editor operation saying how this impact popup display,non-negative
+enebo should frog foo work doesnt linux ruby,negative
+this functionality should eventually replaces model exporters only delegate the outdated gene package method used by the monitor obtained pass,non-negative
+todo iterator filter would be nice here instead of the mucking around with the collection,negative
+xxx this should not be hard coded,negative
+todo allow user requests to the system parents,non-negative
+another ambiguous name must be changed see also clearable jmeterguicomponent,negative
+todo should save and restore the last positions of the toolbars,non-negative
+Owners for saving cache details may add original response later,non-negative
+todo should have all the information that the notationsettings object requires,non-negative
+This weakly ridiculous,negative
+todo this assumes to receive only set notification that is good acceptance,non-negative
+for point base type cards point base blob and the size is valid requires size for blobs then somewhat larger than the default size specified that is practically useless,negative
+fixme lose syntactic elements here and others like this,non-negative
+stolen by org apache xerces impl xmlentitymanager getuserdir the xerces team that ascii characters must escape,non-negative
+only check debug level logging todo should always leave this tfm,non-negative
+"xxx wrong, but will have for now",negative
+"note will move this behavior from subclass Namespace, but start here",non-negative
+"todo mri behavior call add depending on the call, but this leads to exceptions when floats are added see http blade nagaokaut cgi bin scat ruby ruby core return callcoerced context true use this mri behavior for now so the ability to add floats",non-negative
+have done this much more from Endloading-Collection Collectionpersister loadingcollectionentry,non-negative
+Error reporting something strange happens this diagnosis,non-negative
+todo think must ensure that the keys are actually cloned while the stroke instances are always unchangeable they,non-negative
+to do what is used elsewhere,non-negative
+have dealt with the installation of the programmer can write little byte pieces for all know and need complete records for writing review maybe this should Tarbuffer could help to eliminate some of the buffer copy,negative
+This meaningful number of non nls to do,non-negative
+xxx failed loading the class correctly should print warning here,negative
+association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association association,non-negative
+not clear what these contradictory versions might cause,negative
+"todo the next line should use buildguard, but shows the guard the diagram why mvw",non-negative
+"this should decode really long, but there is a result Hex and octal literal end Don work",negative
+to do so temporarily that the final result is likely not property reference per,non-negative
+jakarta commons logging listener note note not use the simplelog your logger implementation cause infinite loop da writes system error which ant traps and directs the log listening layer around the following names for the log org apache tools ant project project_name for project events org apache tools ant target_name for target events task_class_name target_name target_name for events individual targets replace all targets and project names and with todo the extended context logging features should be used and these should first use ant target_name for target events ant target_class_name target_name for events.,negative
+todo encounter deleted object during part of this traversal will cancel the rest the traversal probably should be the entire traversal single mdr transaction,non-negative
+todo uml event has parameters the event metaclass uml corresponds to the trigger metaclass uml see uml suprastructure page,non-negative
+todo must improve the index dialog allowing specifying the memory option for now simply accept the default setting for the index access method valuesmap put indextype with btree,non-negative
+Fixme ugly cast contact model,negative
+xxx really do how this of the xml processor still involves processing better solution imo would create for project and goal and then process the tree and have project goal with its attributes similar with description finally switch support for dom things can work smoothly almost completely avoided could still create demand for backward compatibility,negative
+"there is any way to check for invalid entries valid input contains at least all printable characters, but could also contain undruckable characters",non-negative
+note source and line arguments are nonsense call any way to make this argument meaningful,negative
+this is not very nice and quite slow,negative
+returns string representative the week week todo look Internationalization return string representative the week,non-negative
+"the number of milliseconds give scope before deciding to do target-out date, this not yet used parameters granularity which uses granularity decide target-out date",non-negative
+todo fix this when there is real implementation,non-negative
+Add system property sampler can see jmeter running nongui mode non nls todo why created new instance,non-negative
+todo enable the user specification ignore case contain case,non-negative
+Todo Factor in Genbaseimpl,non-negative
+why this special case tfm,non-negative
+todo check there real definition elephants when ref defined,non-negative
+"some other primitive should avoid calling methods primitive names can handle primitive as object message, but the hole is useful now",non-negative
+full precision remains slower than mri,negative
+todo jfreechart set this method the categoryitemrenderer interface,non-negative
+Make sure that this race condition thread is sure who wins the race,non-negative
+todo register lister for target todo item changes and for new showstep requests,non-negative
+todo add test methods here the name for example must start with test,non-negative
+todo deprecate since getpluginclass called longer,non-negative
+Show todo dialog,non-negative
+todo bobs says what the purpose of this flag please document,non-negative
+Stupid care is automatically increased,negative
+"null brand new collection this is also inefficient with arrays, the snapshot can be even better",negative
+That could be smarter.,negative
+"If these fields are public, they also appear externally used, they are different from httpconstants get etc. Some cases they seem to have used the method name from the Tomcat log, but the rmethod field uses the value for httpsamplerbase method, for which httpconstants most approximate",non-negative
+"all the following have been converted use the datatype objects, why not only have case types zero and preset this seems pointless rmm",negative
+todo handle writing in original buffer better,non-negative
+todo potentially look optimization of these two arrays,non-negative
+"Clone Dynamic Scope, as this new instance block all previously captured instances of this block can still start overwriting these values when new ones make an enebo once Even last class and last method can be unchangeable Duplicate remove",non-negative
+Window jdk workaround,negative
+"Error sql inconsistent with the setting of the current catalog you have database with periods spaces then some cases you need to surround the catalog with quotes, for example you have named catalog with spaces You need to run the following sql usage with spaces, but the same does not always apply to the jdbc api method connection kitCatalogue for some old versions microsoft drivers you need to quote the catalog well, but for newer versions of the drivers you do not have to quote the catalog here, the unquoted version first then that fails will try to quote",non-negative
+"What Progressmgr uses here, where comes from",non-negative
+Add comment with the specified string todo currently doc only param text reading the property,non-negative
+Customize the templateableelement of the client and list template parametersReplacement of list parameters,non-negative
+all others could also be private,non-negative
+create entities fixme these methods should be defined,non-negative
+todo definitely want to respond addition and distance transitions can be more specific when registering handset,negative
+"todo this actually hack some chart types like the statechart charts access to the current chart get some information, this could cause problems there another state chart active remove the current project before loading the new one",negative
+mvw in this case have the call sets selected outside the construction model otherwise the combo has not updated with the new selection the same probably applies the cases above,negative
+"Why do you need this good control, why instincted when it is not always required",negative
+todo ary_sort_check should be done here,non-negative
+this inner class maybe implements case statement something about smart here,non-negative
+Damn gtk look and feel,negative
+Remove todo,non-negative
+todo removes the nodes from the checkdirty card should later case some can be removed,non-negative
+todo if jdk remove the earliest jdk supported squirrel then the hardcoding of the Boolean data type,non-negative

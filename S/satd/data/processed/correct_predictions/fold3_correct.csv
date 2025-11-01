@@ -1,0 +1,171 @@
+Comment,Sentiment
+calculate the adjusted data area taking into account the effect this assumes that there renderer all this effect bit ugly hack,negative
+todo draw the interval marker with effect,non-negative
+todo optimize away this lookup for entities unsaved value undefined,non-negative
+todo translation,non-negative
+todo should really move this log statement collectiontype where this used from,non-negative
+generate the intno the given message the predecessor the given message has only one successor then return the string representation the given integer the predecessor the given message has more than one successor then this case parallel execution messages message and message are concurrent within activation hence this case use syntax like this means that the first successor the ordered list successors that has more than one entry will get the postfix the second etc todo document exceptional behaviour param umlmessage the uml message object generate the sequence number for param umlpredecessor the immediate predecessor message uml object that has the given message successor param position the integer position the given message within its sequence return the generated sequence expression string null the given message was null,non-negative
+todo remove,non-negative
+todo these assertions should separate tests,non-negative
+todo this should not public check all usages and put appropriate methods api object,non-negative
+todo decompose getjavapackagemodule don parse fullname,non-negative
+return cal gettimeinmillis preceding code won work with jdk,negative
+todo move mmutil some other common place and merge with umlcomboboxentry findnamespace,non-negative
+command set selected figs their minimum size despite its name really the minimum size selected here todo rename this class author markus klink,non-negative
+todo should this done even not full test plan and what load fails,non-negative
+the following ugly conversion from text byte necessary because the byte class inconsistant when asked output hex does unsigned byte but when asked read back the same thing using the hex radix insists that the input must signed get around this size the conversion integer then truncate that byte and finally convert the byte byte yech,negative
+maybe should consider creating global cache for the random files make jmeter more efficient,non-negative
+need add static block here,non-negative
+stupid scrollbar policy attempt work around bugs people have been seeing with ibm jdk sep,negative
+todo bindpropertyresults alias returnelem,non-negative
+xxx wrong but will have for now,negative
+don try restoring the url todo not,non-negative
+note will move this behavior out subclass namespace but start here,non-negative
+todo move magic number descriptive constant,non-negative
+swaldman modify allow null values signify fall through poolconfig defaults,non-negative
+todo perhaps just coincidence that all the channels for which should raise are instanceof selectablechannel since stdio not this bothers slightly con,negative
+todo make these separate tests,non-negative
+todo add recent patterns,non-negative
+hack for ant type value ant type component name which can namespaced need extract the name and convert from qualified name uri name,negative
+first determine the size the chart rendering area todo workout insets for swt,non-negative
+todo move ioutilities see net sourceforge squirrel_sql client update updateutil createzipfile filewrapper filewrapper,non-negative
+this really irritating,negative
+todo implement caching proxies,non-negative
+todo can remove this once the deprecated ctor can made private,non-negative
+todo model implementation independent,non-negative
+need that here rather than the save event listener let the post insert events have filled entity when identity used ejb,non-negative
+this work around for what looks like bug syntax error qualify with the schema the new table name but not the old alter table public tablerenametest rename public tablewasrenamed the second public apparently not currently valid thing,negative
+todo make assert here,non-negative
+could refactor these bit,non-negative
+compatibility kludge for jedit and earlier,negative
+bug should rely xmlcalendar normalize dave value ensure that all date value fields are taken into account,non-negative
+todo also check reg_anchorindex anchor,non-negative
+todo add and delete not currently supported non nls,non-negative
+remember change this when the class changes,non-negative
+this the main class for the gui subsystem users the gui subsystem components that are place themselves any the gui components register themselves this class todo add the rest the registers this author linus tolke since,non-negative
+todo move empty implementation figgroup gef,non-negative
+todo this code cloned over and over again tfm,negative
+should actually rework this class not implement parser and just process path expressions the most convenient way,non-negative
+todo columndisplaydefinition should also have the type string date double integer boolean,non-negative
+fixme due startengine being commented engine will always null private standardjmeterengine engine,non-negative
+todo exact ordering only required for some tests change the comparison set compare where necessary,non-negative
+todo check just get the first zip entry since the zip file should contain only one xmi file thn,non-negative
+now handle specific plot types and yes know this some really ugly code that has manually updated any time new plot type added should have written something much cooler but didn and neither did anyone else,negative
+note source and line arguments are nonsense call any way make these arguments sensible,negative
+deleting the last diagram lets create new one todo once mdi won need this,non-negative
+todo this the correct default,non-negative
+todo these were missing not handling them elsewhere,negative
+wrapper convert junit class into testcase todo work out how convert junit assertions they are treated failures rather than errors,non-negative
+not yet ready dataimportglobalpreferencestab tab new dataimportglobalpreferencestab return new iglobalpreferencespanel tab,non-negative
+todo bob says looking focus change flag the start interaction this detect when focus gained prop panel field the assumption editing that field about start not good assumption need see can get rid this,negative
+todo fix doctype,non-negative
+tests the list with namespaces defined getvalidnamespaceclasses contains only valid namespaces todo this test does not test anything really,negative
+todo what the implication this,non-negative
+todo validate port numeric,non-negative
+todo just noticed that mysql supports multi bit bit column using the getobject setobject methods with byte would valuable some point make this code bit more dbms specific,non-negative
+todo fix this when there real implementation,non-negative
+todo this temporary method making sure the model updated loss focus combo box the long term should attempt update the model each keypress see java awt event focuslistener focuslost java awt event focusevent,non-negative
+todo author fdietz add error dialog,non-negative
+todo same zero length checks file above,non-negative
+eatm call the deprecated method which does the same thing but might have override older code,non-negative
+todo somehow add the newly created foreign keys the internal collection,non-negative
+todo factor into genbaseimpl,non-negative
+something wrong don know the cwd todo this behavior really desirable mov,negative
+does matter that this doesn set the type correctly,non-negative
+todo hard coded jdbc odbc bridge jdk brings back for nvarchar columns sql server tables,negative
+ensure that this race condition thread safe doesn matter who wins the race,non-negative
+fixme show dialog with the error,non-negative
+can use the proxy mechanism cast bsh this the correct interface,non-negative
+todo what does the magic number represent here put explanatory literal tfm,negative
+todo there problem with the constructor for the rbc you have provide the rules the constructors setters available,negative
+todo better error handling,non-negative
+todo potentially look optimizing these two arrays,non-negative
+don allow override content length todo what other headers are not allowed,non-negative
+jason remove _session getsessionsheet getsqlpanel executesql sql,non-negative
+todo what progressmgr used here where does come from,non-negative
+class display graphics for uml synchstate diagram todo the font increases the circle should grow too author pepargouml yahoo,non-negative
+todo reconfigure exception handling distinguish between errors that are possible due bad input data and those that represent unexpected processing errors,non-negative
+fixme this pretty gross should have cleaner initialization that doesn depend package visible fields and ideally atomic probably using immutable structure replace all once lazy null when groups defined,negative
+split these functions off into subclass basefavouriteaction,non-negative
+this regular expression should cover anything from com info permits usage invalid top domains though bug fdietz added and regular characters example mail toplevel mail todo see can replace the matching code with ristretto stuff,non-negative
+todo check this result,non-negative
+__x _notes see notes findmostspecificmethod __x _this method should rolled into findmostspecificmethod,non-negative
+and its stereotypes todo aren stereotypes handled elsewhere,non-negative
+single arg when but contains array know real literal array fixme this gross way figure out parser help similar yield argument passing expandarguments would better,negative
+fixme this function needs documentation return vector,negative
+fixme ideally javaobject instances should marshallable which means that the javaobject metaclass should have appropriate allocator jruby,non-negative
+todo ugly here,negative
+allow the mimetype the file control the content type this not obvious gui you are not uploading any files but just sending the content nameless parameters todo needs multiple file upload scenerio,non-negative
+todo should not using assert here but don want change illegalstateexception lead release don know how much testing done with assert,negative
+xxx this check previously used callmethod check for equality between classes when scanning the hierarchy however the check may safe should only ever have one instance bound given type constant found unsafe examine ways avoid the call,non-negative
+remove this diagram from existence todo move gef,non-negative
+todo move utils class jmeterutils,non-negative
+create our bandbuffer which just small slice the image todo used fixed height buffer now but could smarter and compute height which would fit some memory budget allowing use taller buffers with narrower images minimizing the overhead multiple rendering passes,non-negative
+this hack and really needs made better,negative
+todo Optimize this search for entities unsaved value undefined,non-negative
+todo put these Nile guards in tree bigger than want now,non-negative
+this should be done for both cases above,non-negative
+defines the methods generate source code from the model of each class provides code generation functionality must be this recognized argouml code generator todo gu independent mechanism pass settings of the code generator required similar to what for reverse engineering see link org argouml uml reveng importinterface getimportsettings and link org argouml uml reveng settingstypes since when the file generator interface replaces,non-negative
+"todo this should hear fired for new target events wizstep updatetabtodo, which can decouple from the project browser",non-negative
+suitable data type for this column the best can know with what this can not be the best behavior here,negative
+todo this first loop just count the elements appears redundant tfm,negative
+the untested plot field,negative
+fixme get the persistent class,non-negative
+Example event does not pass jmetervariables because they are useful for the proxy recording to do this the correct threadgroup name,non-negative
+"For arrays, the collection load should be terminated before solving the entities, since the actual array instances are not instantiated during loading, this could be polymorphic and have implemented two different operations for arrays differently.",non-negative
+todo test cover for this createproppanel tfm,non-negative
+remove the casting diagramfactoryinterface soon diagramfactoryinterface removed,non-negative
+Undocumented hack allow browser actions to work xxx clean,negative
+"not sure if this test is required, but does not cost any hope someone will be competently checked",negative
+todo add tests check for name clip long option Abbreviations correspond to shortest unique abbreviation,non-negative
+todo this should be managed the detail span targetlistener tfm remove the following line,non-negative
+calculate which critics should be able to actively apply themallcritics for given designer note setting global data the isenabled bit each critic is based on the needs of a designer really support more than one designer why each designer would support more than one designer has its own agency todo should loop across simple list critics not compoundcritics param the designer,non-negative
+todo this method outdated use getinputmap etc below,negative
+todo can remove this once the outdated ctor can be made private,non-negative
+todo return content type after mime part the mail,non-negative
+bug fdietz should list Addall Arrays aslist rfcheader getcc instead,non-negative
+updates copart box from updatelayout da model event with effect on the attributes operations and from rendering changes all cases to do the above statement means that the entire content of the compartments will be rebuilt if add remove attribute operation reception would recognize better compartments for add and remove events and make minimal change instead of completely remove comment mvw this bit exaggerated since the populate method already greatly optimized,negative
+todo this broke statements other than selects for sub-questions,negative
+ignore todo for now,non-negative
+"the main class for the gui participants the gui parts, which are themselves the gui components, register this class and add the rest the registers of this author linus tolke since",non-negative
+todo move empty implementation figgroup f,non-negative
+todo must give users this,non-negative
+todo exact order only required for some tests change the comparison rate compare if necessary,non-negative
+"This form, which is used by notes, essentially the same as the above with result set mapping reference but without cache mode readonly and comment fixme annotations can not use from pov deprecated param query remove the sql query string param resultsetref the result set mapping name param queryspaces all query spaces used for automatic flushing of param cacheable, whether the query results are cached param cacheregion cached the region into which the results param timeout jdbc level timeout applied param fetchsize jdbc level fetch size applied param flushmode use for this query param parameter types parameter type map param callable does the query string represible object proc",non-negative
+todo correctly implement next function the model subsystem for the output,non-negative
+not yet ready dataimportglobalpreferencestab new dataimportglobalpreferencestab returns new iglobalpreferencespanel,non-negative
+won compile with vaj no_jikes object adapterfactory adapt mapping,non-negative
+This may be negative,negative
+add todo author fdietz error dialog,non-negative
+todo get sql rendering out here create ast for the join expressions use the sql generator gramma generate the sql text for the index expression,non-negative
+Windows Bug Workaround case yes Confirmation has been displayed,negative
+something wrong knowing the cwd todo this behavior really desirable mov,negative
+load xmi file before each pgml files fix the following loading of the model before something else due to the Zargo with the profiles have currently removed this hack umlfilepersister and think should also be removed from here,negative
+todo should deal with this outdated efficient internals directly with Rubyhash,negative
+this should also clearly isdynamic raw parameters lasting results,non-negative
+fix this currently only here because some problems with iooutputstream writing naked runtime without proper scope,non-negative
+"todo copied from umldiagramrenderer get the fignode from the specified level, which represents the given model element the fignode portion association class returned preference of the fignode part fungide found then fignedge searched and the fignode that introduces its edge back param place the layer with the fignode param model element find the model element Presentation for the return of the fignode presentation the model element",non-negative
+todo should perhaps stop finding top priority first,non-negative
+don allows override content length to do what other headers are not allowed,non-negative
+Error above the method,non-negative
+__x __x __x __x todo find out why __x __x __x __x kludge is not able to get the sheet for some reason __x __x __x __x size always correctly displays the size that causes __x __x __x. The subfields have their scrollbars showing bit __x __x __x __x increase the size of the panel the scrollbars __x __x __x are not displayed __x __x __x,negative
+"todo should not find out this really zero back, something better here",negative
+what could start new servers here,non-negative
+todo this method can replace getclass getsimplename if argo Drops support for Java versions,non-negative
+Install the trap eat securityExceptions Note this temporary and will be removed future version http bugs sun com bugdatabase view_bug bug_id,negative
+todo remove this old implementation after it has been proven that tfm is not needed,non-negative
+the following mdr-specific requirements for generic all model subsystems tfm,non-negative
+Fix path allow the use of unc urls,non-negative
+aliasrefnode fix wrong wrong aliasrefnode gettext todo koscher here todo koscher here,negative
+turn focus steals workaround should remove the future,negative
+Maybe nothing,non-negative
+check for field object note could somehow eliminate throwing the exception,non-negative
+the drag gesture listener alerts drag gestures recognize the typical response initiating drag previous dragsource startdrag todo find way show different image when multiple elements are drawn param draggestureevent the draggestureevent describes the gesture that has just occurred see java awt draggesturelistener draggestureer recognized java awt dnd draggestureevent,non-negative
+xxx commit to combine Char and Extender here,non-negative
+todo not be sure that this is the best method,negative
+to report this,non-negative
+todo find out more reliable way with other type that shows database specific type,non-negative
+Create our tape buffer that only small cut the image todo uses fixed height buffer now but could be smarter and calculate height that would fit some memory budget with larger buffers with narrower images minimizing the overhead multiple rendering passes,non-negative
+Todo-litter exception,non-negative
+Cache this sql,non-negative
+Wish could be this friendly only namespace,non-negative

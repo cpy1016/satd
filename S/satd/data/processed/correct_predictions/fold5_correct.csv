@@ -1,0 +1,170 @@
+Comment,Sentiment
+xxx this should not hardcoded,negative
+todo yet another ambiguous name does need changing see also clearable jmeterguicomponent,negative
+could make this configurable,non-negative
+delete the file not valid file,non-negative
+singleton for now may change per classloader,non-negative
+defines the methods generate source code from the model each class providing code generation functionality must implement this recognized argouml code generator todo gui independent mechanism pass settings the code generator needed similar what have for reverse engineering see link org argouml uml reveng importinterface getimportsettings and link org argouml uml reveng settingstypes since when replaced the filegenerator interface,non-negative
+todo document what does this interacts with event pump some manner param objects new objeccts,negative
+todo check that entry getidentifier equals requestedid,non-negative
+todo support real types,non-negative
+fixme make bodynode non null parser,non-negative
+fixme check that there isn already series with the same key,non-negative
+todo clone_setup here,non-negative
+todo this class listen the model will able change live done the figs diagram,non-negative
+todo really should separate class,negative
+for pointbase type maps pointbase blob and the size isn valid requires size for blobs then set something reasonably large like the default size size specified that practically useless,negative
+case this called the awt thread log message this most likey bug,negative
+future may want create tablepopupmenu allow cut copy paste operations,non-negative
+todo this tagged value name which will never trigger event,non-negative
+builds interface with given name param name the given name return interface todo this needs extra parameter specify the model extent where the new element should created,non-negative
+xxx what the following doing should run javadoc executable null,non-negative
+not already defined add new that guesses which signature use todo just adding first one right now add signature guessing logic,non-negative
+todo much rather have this done from endloadingcollection collectionpersister loadingcollectionentry,non-negative
+todo optimization here would consider cascade deletes and not gen those delete statements the difficulty the ordering the tables here the cascade attributes the persisters the table info gotten here should really self contained class representation defining all the needed attributes then could then get array those,non-negative
+have reached the reporting boundary need allow for margin error otherwise can miss the slot also need check not hit the window already,non-negative
+todo without the null check the following throws npe many times when called from figedgemodelelement modelchanged need think about,non-negative
+todo maybe call getrowselection,non-negative
+todo the reference the method org argouml uml vetoablepropertychange getvetomessage string was here but the class does exist anymore where this method never used param propertyname the name the property return message null not applicable,negative
+todo should the encoding configurable non nls,non-negative
+todo need make the majority this functionality into top level support class for custom impl support,non-negative
+not clear what can cause this conflicting versions perhaps,negative
+bug fdietz should instead tolist addall arrays aslist rfcheader getcc,non-negative
+todo need way set the line color and width here but testdependencies thinks this creates dependency cycle fig line new argofigline snapx snapy snapx snapy argofig line_color line setlinewidth argofig line_width,non-negative
+this refactoring depends the following api methods getcreatetablesql,non-negative
+jakarta commons logging listener note not use the simplelog your logger implementation causes infinite loop since writes system err which ant traps and reroutes the logger listener layer the following names are used for the log org apache tools ant project project_name for project events org apache tools ant target target_name for target events task_class_name target_name for events individual targets all target and project names replace and with todo should use the advanced context logging features and expose them first todo this _very_ inefficient switching the out and tracking the logs can optimized lot but may require few more changes the core since ant,negative
+should indicate that are processing insert update delete query with subquery implied via collection property function here need use the table name itself the qualification alias todo verify this works for all databases todo this also the case non indexed scenarios,non-negative
+this the new better way use classespath instead sourcespath the code currently the same you need class files directory use this jar files,non-negative
+todo use default value appropriate type for,non-negative
+todo uml event has parameters the event metaclass uml corresponds the trigger metaclass uml see uml superstructure page,non-negative
+todo mvw this needs rethinking rework have the following questions why does not search for stereotype the namespace using properties and only create new stereotype will actually used why there not getstereotype string name string baseclass edited mst,negative
+two plugins provide same class,negative
+fixme ugly cast contactmodel,negative
+todo this probably related the sendevent that sending the signal but the association not navigable that direction,negative
+make easier enter tab can use tab but that awkward,negative
+fixme getvalueformat method,non-negative
+xxx really don like this the xml processor still too involved the processing better solution imo would create for project and target too and then process the tree and have project target deal with its attributes similar with description eventually switch add support for dom things will work smoothly can avoided almost completely could still created demand for backward compatibility,negative
+unused parent,non-negative
+todo correctly implement next function the model subsystem for issue,non-negative
+fixme can get optimized for ieqlnode,non-negative
+todo enable some proper tests,negative
+xxx check appropriate type,non-negative
+returns string representing the week week todo look internationalisation return string representing the week,non-negative
+set the number milliseconds leeway give before deciding target out date todo this not yet used param granularity the granularity used decide target out date,non-negative
+mac and previous todo have idea how get someone must fix,negative
+todo can limit stored procedures,non-negative
+this class manages the windows for the application todo correct these notes when session closes the window manager will ensure that all the windows for that sesion are closed similarily when window closed the windows manager will ensure that references the window are removed for the session jason prior this patch there was some code movement from this class sessionmanager the idea being that sessionmanager was the controller still want this remember the future there will probably sdi well mdi version the windows author href mailto colbell users sourceforge net colin bell author href mailto jmheight users sourceforge net jason height,non-negative
+fixme optimize for cases where have false branch,non-negative
+workaround for backward compatibility sets with not null columns assume all columns are used the row locator sql,non-negative
+todo full precision remainder slower than mri,negative
+utility method encode string way that allows saved properly xml file and regained filtering out any noice that xml framework might have seen fit add todo why are doing this ourselves surely encoding information for xml serialization well known task tfm have never understood why this being done think should remove any usage bob param_x _str_x _the string encode return_x _the encoded string,negative
+todo should warn the user have removed something tfm,non-negative
+don call super close because that reader used other places,non-negative
+fixme constdecl could two seperate classes done differently since constnode and name never exist the same time,non-negative
+next version remove this,non-negative
+dms should let this exception out,non-negative
+unhappy about this being public there better way,negative
+todo need uml equivalent,non-negative
+todo bobs says what the purpose this flag please document,non-negative
+nov calling this drive letter windows causes drive access,non-negative
+fix bug arg arg was causing parse error however define arg arg this seems because the parser skips the terminator for the long options but was not doing for the short options,negative
+null brand new collection this will also inefficiently handle arrays which have snapshot can any better,negative
+all the following have been converted use the datatype objects why not just have case types null and default this seems pointless rmm,negative
+retarded gtk look and feel,negative
+jason need these,non-negative
+know bad create object better idea,negative
+todo appropriate the templateableelement the client and list templateparametersubstitution the list parameters,non-negative
+todo move diagram subsystem,non-negative
+todo presumably this only relevant obj actually model profile added test isamodel obj isaprofile obj would clarify what going here,non-negative
+are still not resolved might represent constant needed add this here because the allowance naked prop refs the grammar collides with the definition literals constants nondeterminism todo cleanup the grammar that processconstants always just handled from here,negative
+todo before inserting find out there already menu item with the same action command replace otherwise insert new,non-negative
+java longer allows content length set don check see http bugs sun com bugdatabase view_bug bug_id todo any point checking the other headers,non-negative
+have find cleaner way put this output,non-negative
+todo define constants for magic numbers,non-negative
+todo possible use more than one variable,non-negative
+todo process warnings set code and message success,non-negative
+this part sucks,negative
+forwards this event the tree model param element the modelelement changed todo this shouldn public components desiring inform the explorer changes should send events,non-negative
+fixme this actually not very cpu cycles friendly are converting from dos java while the underlying sun implementation will convert from java dos time for internal storage,negative
+the method extending something then have test the handler initialized,non-negative
+todo didn check the height yet,non-negative
+todo figure out more reliable way handle other type which indicates database specific type,non-negative
+todo cache the persister this shows yourkit,non-negative
+this the old way and deprecated classespath the right way this and above,negative
+fixme really want declared methods includes private protected and does _not_ include superclass methods also the getdeclared calls may throw securityexception running under restrictive security policy,negative
+apparently some environments you can catch the security exception all applet will probably have work around,negative
+todo doesn't work for Entitymode dom,negative
+"Here is bizarre the api defined terms plain timeperiod, which do not use the time zone and locale specifies the constructor only the time zone, which is the period instance of regulartimeperiod",negative
+Todo needs this,non-negative
+fixme check that there are already series with the same key,non-negative
+Return cal gettimeinmillis before code gained work with jdk,negative
+fixme clearing read buffer here this corresponding,non-negative
+"the generated classes must not add the generic glass, the old Jonas buggy",negative
+mask values for test_type todo remove either match contains them mutually exckusive,non-negative
+"the following ugly conversion from text byte necessary because the byte class inconsistently, if requested output Hex not signed byte, but if asked, read the same thing with the Hex Radix insists that the input must get to this size the conversion integer then trincate the byte and finally convert the byte byte yech",negative
+todo why clone the return value of this the only reference right should require a separate copy,non-negative
+here do not fully understand how these types are used all the databases and port still had time to implement support of the dialects for them this exclusive list keep these less commonly used types from failure of the test even since not all of these types appear java and currently support compilation of the code base with the use of integer values for new types that were introduced java instead of the type constant names,non-negative
+todo this tagged value name that will never trigger event,non-negative
+now some special cases treat yes ugly code alert,negative
+"not necessarily necessary, since the renderer set is not used for the parcel",non-negative
+sss fixme where is this setlineposition arraynode getposition,non-negative
+not already defined add new that guess which signature use todo only adding first a now rate signature logic,non-negative
+__x __x _solve relative class type __x __x _static field inner class __x,non-negative
+determining the passed parameters return direction art todo has this duplicate link isreturn object return true return direction art param handle the parameter,non-negative
+todo these almost rubymodule instance_methods the metaclass perhaps refactor,non-negative
+"fixme this version faster than the previous, but both suffer from crucial error impossible to create object space with iterator that either hold objects that may have otherwise collected have way guarantee that call hasnext will correct that subsequent call next will produce object for our purposes for now this can be acceptable",negative
+"discovered that the Loginame field can be zero, that case, as know, have the correct view",non-negative
+the crosshair values must be updated,non-negative
+todo collection type specify without interrupting callers,non-negative
+for now use the same renderer every other future change this use new instance reneeder for this data type,non-negative
+todo supports multiple signers,non-negative
+Temporary,non-negative
+supports the system to fix unc paths possibly later,non-negative
+algorithm check for any level one annullability breaks look non null components recursiv check next level annullability look next level annullability look check next level annullability check next level annullability breaks the previous implementation not null stuffs where checked filtering level one one only actualisable insertable columns sitting sub component update false has effect not null check the main component has good check check this implementation keep this feature but never see any documentation returning that but for sure limitation,negative
+yow that's still ugly,negative
+test delivery model events todo have not documented exactly which events arrive and when author linus tolke,negative
+"make simple input tab can use tab, but the embarrassing",negative
+"todo callback for value would be more efficient, but unlikely large cost constants are rarely assigned",non-negative
+should actually not implement this class parser and only process path expressions the most convenient way,non-negative
+Implement needs visualized that testbeangui can find the right gui class todo remove unsharedcomponent probably not useful for testbean,negative
+"todo should use implicit zero for body, but problem punt until later",non-negative
+fixme should continue this work with platform locality Hardcoding,non-negative
+They were missing without treating them elsewhere.,negative
+Wrapper convert junit class to testcase todo work as convert junit claims they treats errors instead of errors,non-negative
+fixme legal here may want unsupported operationexception,non-negative
+remove the same parent see org argouml uml diagram fignodemodelelement updatebounds,non-negative
+todo this work should be moved until actually needed for the display,non-negative
+How should this work for non-pojo entities?,non-negative
+todo equal zero length checks file above,non-negative
+eatm calls the outdated method that does the same but may have overwritten older code,non-negative
+for dom collections only todo would be better this was done the higher level printer,non-negative
+The necessary register can only appear where clause,non-negative
+should exit end the test applications only server da host non null,non-negative
+non-strict option,non-negative
+Houston have problems,negative
+The problem with the constructor for the rbc you have provides the rules of the constructor setters.,negative
+todo this class should move package org argouml uml behavior common_behavior,non-negative
+todo display warning dialog this may take some time,non-negative
+for modules useful would be able to remove their factories to remove the effect of this method not yet tested param factory the factory,negative
+fixme this determine module strange place and should somehow block,negative
+"Fixing errors arg arg caused parse errors however arg arg define this seems because the parser skip the terminator for the long options, but not for the short options",negative
+"rate this can happen result bad file read this case would better replace the wrong value with something valid the default value for the property, but for time only aware that all problems occur here most likely programming error bail out Note can have blank values from re-creating elements and must have the default settings even when loading previous versions jmeter test scripts some values not correct and should check default values todo this and possibly change",negative
+todo split into inherited attr critics and local attr critics,non-negative
+otherwise is required too wide,non-negative
+knowing bad object create better idea,negative
+"Subsystem ""todo move chart""",non-negative
+junit wrap solo tests in this way can extract the original test name with little hack,non-negative
+That's not correct.,negative
+get found here Matching method use todo select narrowest method continuation of search,non-negative
+are still not resolved could represent the constant needed to add this here because the addition of naked props the grammar collides with the definition of literal constants non-determinism clean up the grammar that process constants always only treats from here,negative
+todo booleanexpresion removed from uml use value specification,non-negative
+recircer for parameters with directionkind return todo this duplicate link hasreturnparameterdirectionkind object param handle candidate parameter return true handle returnparameter,non-negative
+todo plugin supports only the headquarters window,non-negative
+__x _notes see hints findmostspecificmethod __x _this method should be rolled in findmostspecificmethod,non-negative
+Error fdietz should be used instead,non-negative
+"todo charset todo this should really request data, but there is no",negative
+"the following debug line now assigns the single most memory consuming line, which assigns the whole argouml approximately all memory assigned suggestions for solutions, there log level fine string string method, which can be used instead of two calls for now linus simply comment log log level fine applying critical _headline",negative
+Warning null calltack here do not think need stack track show how the method related,non-negative
+todo col add method databasemetadata that returns array objects for getbestrowidentifier for postgresql put this kludge the new function this way all the kludges are keep one place kludge for some dbs postgresql there actually pseudo column providing the rowid but the getbestrowidentifier function not implemented this kludge hardcodes the knowledge that specific dbs use specific pseudo column onsend you must create the creation instruction other oid column not available default,negative
+boolean true file exists and can be described to implement the real uid gid fixme need writeable_real_p filetest,non-negative
+create empty but initialized instance uml method return initialized uml method instance todo requires an additional parameter to determine the size of the model in which the new element is to be created,non-negative

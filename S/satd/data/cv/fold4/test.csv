@@ -1,0 +1,191 @@
+Comment,Sentiment
+unused,non-negative
+todo this whole block can deleted when issue resolved,non-negative
+todo the namespace created events currently the model think this wrong they should the namespace the activitygraph vec addall model getmodelmanagementhelper getallmodelelementsofkind model getfacade getnamespace gettarget model getmetatypes getevent,negative
+fixme draw outliers,non-negative
+holder for storing cache details perhaps add original response later,non-negative
+fixme clearing read buffer here this appropriate,non-negative
+todo settext gef should call setbounds instead directly changing then will have event generated correctly gef,non-negative
+the following variables are set standardjmeterengine this done before start called the values will published the thread safely todo consider passing them the constructor that they can made final avoid adding lots parameters perhaps have parameter wrapper object,non-negative
+fixme this function needs documentation constructor param string name,negative
+todo not sure this correct could not find docs how this,negative
+there must better way fixing this the problem that this method can sometimes called result text area scroll event which case the caret position has not been updated yet,negative
+sql server least needed this dropped after use strange,negative
+todo please add some javadoc ugly classname also,negative
+todo this code should really check ruby equals method implemented not,non-negative
+only verification debug level logging todo should leave this always tfm,non-negative
+todo improve this test non nls non nls missing variable name,non-negative
+report error something weird happens this diagnostic,non-negative
+create empty but initialized instance uml operation return initialized uml operation instance todo this needs extra parameter specify the model extent where the new element should created,non-negative
+todo should orphans really deleted during lock,negative
+expression implements one the combobox select todo euml module project,non-negative
+todo author fdietz should removed only use streams,negative
+todo think need make sure the keys are actually cloned whereas the stroke instances are always immutable they,non-negative
+todo this next line safe what happens there just one comment edge comment edge and single message,non-negative
+xxx failed load the class properly should print warning here,negative
+reply set design material that are the subject this todoitem return the offenders todo offenders need more strongly typed tfm,non-negative
+used only for regression testing todo obviously get rid all this junk,negative
+todo should check the current isolation mode explicitly,non-negative
+xxx ignore attributes different maybe store them,non-negative
+todo the next line should use buildguard but doesn show the guard the diagram why mvw,non-negative
+for script example that modifies tasks other targets work very ugly the reference replaced runtimeconfigurable,negative
+todo entities can compared and entity name fix this,negative
+todo this temporary that the end result will probably not take property reference per,non-negative
+fixme cloned the chart but the dataset aren cloned and should that,non-negative
+sss fixme does int suffice need long,non-negative
+urgent todo sort out equals and hashcode present equal instances can will have different hashcodes problem when proper hashcode used tests stop working listener data disappears when switching views this presumably means that instances currently regarded equal aren really equal see java lang object hashcode,negative
+todo need allow user specify this,non-negative
+xxx could perhaps also call thread stop,non-negative
+todo allow the user specify the sequence name for dialects that don natively support auto increment columns without using sequence trigger combo,non-negative
+use count the default this mimics the old behavior although none might better option moving forward the case callable,non-negative
+jun waitfor hangs some java implementations,negative
+todo this references the concrete factory need factories factory,non-negative
+todo ristretto should handle the logging streams another way,non-negative
+todo add javadocs,non-negative
+todo this nasty quick hack needs api this,negative
+dialect delegate for the axion database todo this dialect not yet complete need provide implementations wherever not yet implemented appears,non-negative
+todo yuck fix after hhh complete,negative
+todo should use implicit nil for body but problem punt til later,non-negative
+empty implementation,non-negative
+implement string value according the jls value may anything beanshell disallow void undefined values should map them the empty string,non-negative
+utility function localize the given string with help text and show the status bar the argouml window this function used favour the inline call enable later improvements would possible show help balloon todo this code also present other root figs param the given string localized and shown,non-negative
+todo find way replace this dependency project,non-negative
+index for the item this could probably more efficient bailing out assigning args past the end,non-negative
+well formedness rule for package check that the alias for imported element doesn conflict with any existing name section uml spec other types name conflicts namespace are checked link crnameconflict todo mvw alias the same another class name then this critic fires but the explanation and wizard are wrong,negative
+this will probably not get used object type,non-negative
+todo reuse the offender list,non-negative
+wtf,negative
+returns all substates some composite state contains todo link getallpossiblesubvertices object and link getallsubstates object are duplicates implemented for mdr isn clear from the javadoc usage whether they should different things this just happened because one noticed already had another method param compstate the given compositestate return all substates,non-negative
+prefix identified implementation specific class todo this should generalized doesn have changed each time new implementation created tfm,non-negative
+don call super packing this frame causes problems,negative
+todo contenttype and dataencoding belong httpsampleresult instead,non-negative
+todo profile dependencies for uml,non-negative
+this effectively the same saver toxml object writer except get provide the dataholder don know why there method for this the xstream class,non-negative
+todo formalize conversion mechanisms between java and ruby,non-negative
+original note jdk under win throwing these warn about lower case upper case possible mismatch bsh console bsh console update prior were squeltching noclassdeffounderrors which was very annoying cannot reproduce the original problem and this was never valid solution there are legacy vms that have problems can include more specific test for them here,non-negative
+todo call config with scope but frame,non-negative
+todo should this also clear isdynamic rawparameters permanentresults,non-negative
+should exit end the test only applies server because host non null,non-negative
+child transactioncontroller throughputcontroller and tpc does not sample its children then will have this todo should this warn level,non-negative
+todo not visible the user,negative
+menubar related methods todo really need have all these menubar methods duplicated here perhaps can make the menu bar accessible through guipackage,negative
+fixme this currently only here because some problems with iooutputstream writing bare runtime without proper scope,non-negative
+mark the contain figpoly complete todo think more work needed gef either this automatically when both ends are set the very least give setcomplete method figpolyedge that calls its contained poly,non-negative
+sets the language expression todo this operation fooling the user thinking that the body the object changed instead new object created there other way mexpression can not altered once created this operation returns newly created object instead param handle the expression param language the new language return the newly created object,negative
+the event fire todo investigate the purpose really let the next call link firepropertychanged string object object fire the old event again the previous invocation resulted exception please document why not fix,negative
+programming error bail out,negative
+get here found matching method use todo choose narrowest method continuing search,non-negative
+todo only fetch names and defer fetching panels until needed,non-negative
+todo booleanexpresion removed from uml use valuespecification,non-negative
+only works for jedit plugins,non-negative
+does not work getfoldername does not work getmessage getuid,negative
+todo protected methods this going require rework some the mechanism,non-negative
+don allow connections created from read only model element any other todo this should considered workaround only works because default place newly created relationships the namespace the fromelement the correct behavior the presence read only elements really depends the type connection well the writeability both ends,negative
+mri behavior this combination flags not allowed,non-negative
+dms better job with specific exceptions just use chained runtimeexceptions,non-negative
+strip off drive letters review would better check file separator,non-negative
+xxx are committing combiningchar and extender here,non-negative
+todo not read yet public setter,non-negative
+not know either type blind guess,negative
+fixme missing full tests for leap year,negative
+report this,non-negative
+boolean true file exists and writable the real uid gid fixme need implement writable_real_p filetest,non-negative
+todo ary_sort_check should done here,non-negative
+this would sensible but does not work public int hashcode return propmap hashcode,negative
+little hack add each listener the start the list this ensures that the thread running the show the first listener and can modify certain values before other listeners are called,negative
+todo throw exception,non-negative
+hack ask the create instance voluntarily providing illegal arguments force the run the class static initializer while the same time not running valid constructor,negative
+todo ruby reuses this logic for other write behavior checking and calling write again,non-negative
+todo should assert this never happens before removing panels should control their own listeners,non-negative
+always add plugins there not good way compare plugin zips and their extracted contents the moment todo determine the best way derive the filesize and checksum the plugin zip that was last extracted should keep around how about using the current release xml file come think perhaps shouldn computing the checksum any existing files why don just get from the current release xml file,negative
+todo why this here who calling this see java beans vetoablechangelistener vetoablechange java beans propertychangeevent,negative
+todo more typed data structure could be used here,non-negative
+"sss fixme this retains the original order if clauses might not maintain the order, since would have sort the constants first each case for the output of jump tables specific situations add body map for emitting later",non-negative
+todo can move this knowledge behind model facade instead of having condition here,non-negative
+command uses the information from link defaultcommandreference run yourself remove iframemediator independence author timo stich tstich users sourceforge net,non-negative
+Ruby constants for strings should move somewhere else,non-negative
+todo should skip the processing here,non-negative
+xxx should always return this wrongly isolated mode,non-negative
+Inefficient work,negative
+required,non-negative
+"Setting samplingstarted before the contollers are initialized, allows them access to the running values functions and variables but does not seem to help with the listeners",non-negative
+jason make menu smarter when adding the second window for the same session hierarchical menu for all windows for the session,non-negative
+"This method checks the timestamp of each file that lists the code evbfiles code and compares it the timestamp of the code jarfile code jarfile code timestamp of newer than any evb file code returned true code otherwise code wrong code returned todo search way check the manifest file, the name convention found param evbfiles hashtable evb classes and other files that added the completed jar file param jarfile jar file, which indicates all evb classes and other files return boolean whether not the code jarfile code date",non-negative
+Fixme make bodynode not zero parser,non-negative
+Fix error jvms that return true false instead of true false of the type editor getastext method,non-negative
+replace todo with the appropriate exception,negative
+the jarfile already exists then wack and re-create should probably think more elegant way to treat that case errors leave people away worse than when started,negative
+Just just right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right just right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right right,non-negative
+todo this class listen to the model able to change live done the fig chart,non-negative
+todo does corehelper getextendingclassifiers object element means that all direct and indirect expanding classifiers only the direct expanding classifiers,non-negative
+todo should check if an error has been logged,non-negative
+todo does not make entitypersister possible depending on sessionfactoryimplementor interface,non-negative
+"Fixme got bundle npes when checking for zeros here, like",negative
+replace todo with correct exception return with error,negative
+builds interface with given name param name the given name return interface todo requires extra parameters specify the model size in which the new element is to be created,non-negative
+use todo not deprecated method,non-negative
+Do not try to restore the URL todo,non-negative
+fixme null check removable once find out how to assign unset name block args,non-negative
+todo won our use path comparator caring uniqueness,non-negative
+swaldman modify enable null values signify case through poolconfig defaults,non-negative
+"todo the reference the method org argouml uml vetocapablepropertychange getvetomessage string was here, but the class exists more where this method never used param propertyname the name of the property return message null not applicable",negative
+"back the statemachine todo called this method, each the figs introduce dependency cycle would be much better, they could only link org argouml uml diagram argodiagram getowner, which does the same thing",non-negative
+You need some format checks here.,non-negative
+todo autor fdietz replace by regular expression,non-negative
+This kind of incoherence with the collection type,negative
+Answer Set of design material that the topic of this todoitem return of the perpetrators to do perpetrators must be typed more strongly tfm,non-negative
+todo should explicitly check the current isolation mode,non-negative
+todo need way set the line color and width here testdependencies thinks this creatures dependency cycle fig line new argofigline snapx snapy argofig line_color line setlinewidth argofig line_width,non-negative
+todo probably rewarding abstract and factor this selection and directory thing more file handling come safe,non-negative
+"fixme clones the diagram, but the record should be cloned and that",non-negative
+"Dumb error workaround You will see the above code __x note that the saved Caret position will first scroll back to __x the saved location but the maintenance can change __x itself result scrolling other place than __x what was saved and since movecaretposition calls __x updatebracketHighlight the bracket highlight from __x limits Calculation is set different physical __x first last lines than what ends with finally __x instead of confusing the user with status messages, the __x appear randomly when changing buffers simply hide the __x message total",negative
+really there are two situations in which insertion into properties defined Superclass Union Subclass with abstract root entity discrim subclass should allow already treated because the fact that unionsubclasspersister alreay always returns for this call may want disallow for discrim subclass only for reasons of consistency sake currently does not work anyway,non-negative
+"Create taggedvalue with tag type that corresponds to our filename of the source module and evaluate the last modified file timestamp todo. This functionality must be moved to a useful location, otherwise tfm can be deleted",non-negative
+very important this class requires free any static reference of each cglib javassist classes otherwise users will always need both their class paths matter that would either use another option here to remove the wintery ispropertyinitiated method and have users received this information through the sessionfactory,negative
+trim done workaround stupid Oracle bug that does not have spaces in front of,negative
+todo Adding the term activated filters of cachekey distinguish filtered collections from unfiltered,non-negative
+implementation string value according the jls value may anything beanshell disallow void undefined values should mapping the empty string,non-negative
+Cyclic dependence between SelectionRerouteedge and Figedgemodel element,non-negative
+"todo bob says look for focus change flag the start interaction these recognize when focus gained prop field the assumption that field over start do not need to see good assumption, this can get rid of",negative
+todo allows some proper tests,negative
+todo find way replaces this dependency project,non-negative
+Sorry otherwise will get classcast exception because the mockcache loaded two different classloader,negative
+todo has not checked the width yet,non-negative
+mac and previous todo have idea how to fix someone,negative
+Workaround for missing Parse ability,non-negative
+This class manages the windows for the application todo correct these notes when session closes the window manager will ensure that all windows for this session are similarly closed when window closes the Windows Manager will make sure that references were removed the window for the session Jason before this patch there was some code movement from this class sessionmanager the idea that sessionmanager was the controller still want this reminder of the future it will probably sdi gut mdi version of the Windows author href mailto colbell user sourceforge net colin bell author href mailto jmheight users sourceforge net jason height,non-negative
+fixme use for block implementation end node because the necessity proc that captures its enclosing scope forblock now represents these nodes and should be renamed,non-negative
+todo moves this to the toolbar project,non-negative
+Workaround for back compatibility sets with not zero columns provided that all columns are used the row locator sql,non-negative
+"flag are the main application is integrated another top-level application like eclipse via the argoeclipse plugin to do this temporary measure, up projectbrowser refactored more appropriate tfm",negative
+don call super close because this reader uses other places,non-negative
+use these methods above,non-negative
+Show fixme dialog with error,non-negative
+are not visible most likely deleted todo this shows more basic problem that should be investigated tfm,negative
+actionaddexistingnode allows inserting existing nodes into diagram author eugenio alvarez Data Access technologies to do why this class have good actionaddexistingnodes,non-negative
+child transactioncontroller throughput controller and tpc not sample his children then this todo should have this warning level,non-negative
+Uml equivalent required,non-negative
+todo should perhaps additionally require that the incoming entity version corresponds to the defined unsaved value,non-negative
+Menubar related methods todo really need have all these menubar methods here duplicates perhaps make the menubar accessible by guipackage,negative
+Jason needs this,non-negative
+"Hack alert attempt to work around mind impliedFromelements that occasionally show between the actual things that this consistently connected occurs from index nodes at least against many not sure, there are other conditions essentially looking ahead to the next fromelement that actually writes something the sql",negative
+todo before inserting you will already find menu item with the same action command replace otherwise insert new,non-negative
+todo protected methods these go require rework some of the mechanism,non-negative
+fixme better ask the renderer instead of datasetutilities,non-negative
+todo possible use of more than one variable,non-negative
+todo the quickguide also mentions open arg open individual file startup print arg print individual file startup and exit why these are gone,negative
+"fixme these are actually not very cpu cycles friendly conversion of dos java, while the underlying sun implementation will convert from java dos time for internal storage",negative
+todo put throws clause again empty method,non-negative
+"todo worried that folders often return even if there is something, although the access is not authorized prohibited",negative
+todo handle situation when asstjnode removes compilationunit null,non-negative
+Modules are included with Shim class must find that Shim handle super appropriate,non-negative
+todo may want to limit the list parameters that include the following wfr parameter type of type Parameter type and type allsupertype of type type type type type type type type type type type type allsupertype of type type type,non-negative
+"fixme the renderer interface has the Drawdomainline method have left the renderer as a subclass abstract xyitemremenderer, the lame",negative
+class management project-related actions that must be managed historically singletons todo unclear whether all these actually managed singletons but for now only moved them from project browser tfm author tom morris,non-negative
+Zero args with block fixme without args index,non-negative
+todo this Brute Force approach update the listener of each event without checking the event type other information go lead lots invalidElement Exceptions Subclasses Implementations updatelisters and they have won the event information make their own decisions,negative
+not used long slowple getsamples load each node,non-negative
+todo should really return the most specific longest match,non-negative
+todo must document why synchronized,non-negative
+fixme really want declared methods contains private protected and _not_ contains superclass methods can also throw the declared calls security exception runs under restrictive security policy,negative
+public object getgoalinfo string target return _goals getproperty target,non-negative

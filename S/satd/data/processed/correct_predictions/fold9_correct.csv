@@ -1,0 +1,180 @@
+Comment,Sentiment
+todo not serialized yet,non-negative
+ruby constants for strings should this moved somewhere else,non-negative
+short circuit for performance,negative
+todo really need this carried over from old behavior,negative
+todo check safe taint incoming string,non-negative
+setting samplingstarted before the contollers are initialised allows them access the running values functions and variables however does not seem help with the listeners,non-negative
+hack order have stdout err act like ttys and flush always set anything assigned stdout stderr sync,negative
+jason make menu smarter when second window for the same session added create hierarchical menu for all windows for the session,non-negative
+xxx jon skeet the comment hasn been done already may not strictly true wrapper maybeconfigure won configure the same attributes text more than once but may well add the children again unless missed something,non-negative
+todo should have all the information that required the notationsettings object,non-negative
+todo all these classes need their own files public,non-negative
+stupidity,negative
+optional args have irubyobject todo confirm,non-negative
+classifier role must return the received messages other cases returns empty list todo must the outgoing messages the received ones,non-negative
+output stream that compresses into the bzip format without the file header chars into another stream the compression requires large amounts memory thus you should call the link close close method soon possible force cbzip outputstream release the allocated memory you can shrink the amount allocated memory and maybe raise the compression speed choosing lower blocksize which turn may cause lower compression ratio you can avoid unnecessary memory allocation avoiding using blocksize which bigger than the size the input you can compute the memory usage for compressing the following formula pre code blocksize code pre get the memory required for decompression link cbzip inputstream cbzip inputstream use pre code blocksize code pre table width border colgroup col width col width col width colgroup colspan memory usage blocksize align right blocksize align right compression memory usage align right decompression memory usage align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right align right table for decompression cbzip inputstream allocates less memory the bzipped input smaller than one block instances this class are not threadsafe todo update bzip,non-negative
+this interface contains methods retrieve objects that represent the different uml types these objects are use tokens used create model elements some methods todo there are parts argouml which assume that the objects returned here are classes should formalize that changing the return types match tfm bob says there should such assumption argouml can document where these are see org argouml model umlfactory buildconnection object object object object object object object see org argouml model umlfactory buildnode object,non-negative
+ugly workaround,negative
+builds method with given name param name the given name return method todo this needs extra parameter specify the model extent where the new element should created,non-negative
+creates new checkbox menu item attached the specified action object and appends the end this menu todo this almost duplicate argojmenu addcheckitem must find way merge param the action for the checkbox menu item added return the new checkbox menu item,non-negative
+check labels etc have been hit apparently gef does require pathitems annotations which ours aren until that resolved,negative
+the constructor todo the name parameter used for the icon and for the tooltip this makes the tooltip impossible param modeclass the next global editor mode param arg the name new argument for the new mode param value the value new argument for the new mode param name the name the command that the tooltip text,negative
+for arrays should end the collection load before resolving the entities since the actual array instances are not instantiated during loading todo could this polymorphically and have two different operations implemented differently for arrays,non-negative
+todo test coverage for this createproppanel tfm,non-negative
+todo when the earliest version supported add the following line setsurrendersfocusonkeystroke true this should help handle some problems with navigation using tab return move through cells,non-negative
+here don completely understand how these types are used all databases and haven yet had time implement support the dialects for them this exclude list will keep these less commonly used types from failing the test also since not all these types appear java and currently support compiling the code base with use the integer values for new types that were introduces java rather than the type constant name,non-negative
+xmiwriter implementation for mdr this implementation clumsy because the specified writer interface wants characters while the xmiwriter wants outputstream dealing bytes could easily create writer from outputstream but the reverse not true todo the old writer based interface can removed when the deprecated modelimplementation getxmiwriter removed author lmaitre,negative
+what the property supposed,non-negative
+fixme document difference between warn and warning rename one better,non-negative
+this class models the designer who building complex design some application domain and needs continuous feedback aid the making good design decisions strong this area needs work especially central idea argo strong currently almost everything hardcoded what can configurable the todolist dependent this class each designer has its todolist each designer has his own agency which the only class that knows all the critics this class listens property changes from designer can create todo items just like the critics hence the designer implements the poster interface todo there strong dependency cycle between agency and designer they either need merged into single class partitioned differently perhaps using interface break the cycle the designer singleton gets passed almost every single part the critic subsystem creating strong coupling throughout tfm author jason robbins,negative
+todo should call start and stop,non-negative
+todo add tests check for name clash long option abbreviations match shortest unique abbreviation,non-negative
+todo won our use pathcomparator take care uniqueness,non-negative
+__x __x _resolve relative class type __x __x _static field inner class __x,non-negative
+todo this method doesn appear used,non-negative
+getname test with,non-negative
+todo get project other necessary context from source getsource,non-negative
+fixme this version faster than the previous but both suffer from crucial flaw impossible create objectspace with iterator that doesn either hold objects that might otherwise collected have way guarantee that call hasnext will correct that subsequent call next will produce object for our purposes for now this may acceptable,negative
+discovered that the loginame field can null that case how know have the correct view,non-negative
+todo move resources resource file,non-negative
+ignore bean doesn get registered todo why does that bother,negative
+dms this totally untested,negative
+todo this actually returns permissions with stereotypes both access and import when the spec calls for only the former but that seems give different semantics the way package imports work review see which wrong,negative
+todo temporary,non-negative
+fixme can use static,non-negative
+create subject headerfield using the senders message subject and prepending fwd not already there param header code columbaheader code which contains the headerfields the message want reply forward fixme author fdietz need this,negative
+todo ruby unlocks the string here,non-negative
+hack workaround sqlquery impl depend having key,negative
+todo callback for value would more efficient but unlikely big cost constants are rarely assigned,non-negative
+there any way check for invalid input valid input includes least any printable character but could also include unprintable characters,non-negative
+todo bob says should not listening here for addition and removal attributes this should done figattributescompartment,non-negative
+can this combined with run run seems have stuff for interactive non interactive compare them side side and see what they differently aside from the exception handling,non-negative
+set the overall status for the transaction sample todo improve adding counts the sampleresult class,non-negative
+this form used from annotations essentially the same the above using resultset mapping reference but without cachemode readonly and comment fixme annotations not use can remove from pov deprecated param query the sql query string param resultsetref the result set mapping name param queryspaces any specified query spaces used for auto flushing param cacheable whether the query results are cacheable param cacheregion cacheable the region into which store the results param timeout jdbc level timeout applied param fetchsize jdbc level fetch size applied param flushmode the flush mode use for this query param parametertypes parameter type map param callable does the query string represent callable object proc,non-negative
+fixme should make this work with platform locale continue hardcoding,non-negative
+fixme legal here may want unsupportedoperationexception,non-negative
+wrap nulls this bit cludge address deficiency the class generator whereby does not wrap nulls method delegate see class generator java fix that then can remove this just have generate the code there,negative
+todo didn check the width yet,non-negative
+wizard which adjust the threshold for critics todo make the treshold setting adjustable without using the wizard and make persistent maybe using the configure button the browse critics dialog see org argouml uml cognitive critics abstractcrtoomany author mkl,non-negative
+before cascade todo should this session instantiate persister,non-negative
+todo open message frame todo handle also message attachments from openincomposer action,non-negative
+todo using taskname here brittle user could override this should probably modified use the classname instead,negative
+references actions that need for mac hack,non-negative
+todo not used gui,non-negative
+searches for type classifier with name the type not found new type created and added the current namespace todo move model subsystem tfm param the name the type classifier found return classifier,non-negative
+todo add button force garbage collection,non-negative
+this weird don set this the column header doesn line with the column contents,negative
+todo this assumes ranges are sorted this true tfm,non-negative
+todo workaround for gef redraw problem force all child figs into the same layer,negative
+todo need add storageoptions the add index dialog valuesmap put st_storage_option_key,non-negative
+todo jfreechart put this method the categoryitemrenderer interface,non-negative
+todo author hubms show there already virtual folder for this tag,non-negative
+add entry for this type entity can assured that all referenced entities have already been processed specify that this entity with the latest batch doing the batch number before adding the name the list faster way get accurate number,non-negative
+todo object was uninitialized proxy this inefficient resulting two sql selects,negative
+simplified these settings little,non-negative
+todo deprecate since getpluginclass longer called,non-negative
+does not appear used yet,non-negative
+fixme check the correct file name,non-negative
+todo should these fields public they don appear used externally also are they any different from httpconstants get etc some cases they seem used the method name from the tomcat log however the rmethod field used the value for httpsamplerbase method for which httpconstants most approriate,non-negative
+todo handle writing into original buffer better,non-negative
+todo restrict violation,non-negative
+fixme this not correct,negative
+put placeholder entries don recurse back and try save the same object again question should this done before onsave called likewise should done before onupdate,non-negative
+all the others could private too,non-negative
+todo error counting needs sorted out present the statistical sampler tracks errors separately would make sense move the error count here but this would mean lots changes also tricky maintaining the count can just incremented decremented when the success flag set this may done multiple times the work round for now the work the statisticalsampleresult which overrides this method note that some jms samplers also create samples with sample count also the transaction controller probably needs changed proper sample and error accounting the purpose this work round allow least minimal support for errors remote statistical batch mode,negative
+todo think need make sure the keys are actually cloned whereas the paint instances are always immutable they,non-negative
+todo the quickguide also mentions open arg open given file startup print arg print given file startup and exit why are these gone,negative
+todo remove this old implementation after demonstrated that not needed tfm,non-negative
+fix path allow the use unc urls,non-negative
+defer argument checking,non-negative
+todo comment field doesn include all options yet,non-negative
+todo this probably isn the best hack but works until can have different root frame setup for easily,negative
+eatm this might better written single loop for the eobject case,non-negative
+todo removes the nodes from the checkdirty map should done later case some can removed,non-negative
+todo can probably release our references the constantfields array and static instance callback hashes this point,non-negative
+hate admit but don know what happened here throw the exception,negative
+"todo this code processes the element import package manually, but must check whether mdr already has something similar automatically part of its namespace processing tfm",non-negative
+todo some invalid sequence tests required,non-negative
+This temporarily switched off there are bug selectorutils matchpatterns where recursive windows even pattern statistics ffftfff results unix statistics ffftfffff results windows,negative
+todo allow zargo profile good,non-negative
+todo can see everything,non-negative
+Eliminate todo,non-negative
+todo connection with interbase spec and adjust this necessary,non-negative
+"todo ruby does not seem to care about invalid numerical mode values, which are not sure if ruby overflows here also",non-negative
+todo allows other configuration handlers,non-negative
+Perhaps should consider making global cache for random files jmeter more efficient,non-negative
+tbd filters volatile and other inappropriate links,non-negative
+Creates new checkbox menu item appended the specified action object and adds the end of this menu to find this almost double argojmenu addcheckitem way merge param the action for the checkbox menu item added back the new checkbox menu item,non-negative
+"This class represents swimming pools for activity diagrams that only have to be placed outside the limits of this figure, but cannot cross with the boundary that is shown here, actually model element are the inherit loss behavior of fignodemodel element, which does not require split fignodemodel element, separate the code, the model element owner requires see issue comment mvw why not give owners instead of the activity graph the obvious candidate maybe the top-state author mkl",non-negative
+todo probably wants to allow the user to set these sequence properties sequence settings,non-negative
+xmiwriter implementation for mdr this implementation clumsy because the specified writer interface wants characters while the xmiwriter wants outputstream business bytes could easily create writer from outputstream but the inverted not true todo the old writer-based interface can be removed when the outdated model implementation getxmiwriter removes author lmaitre,negative
+todo not_allocatable_allocator probably confirm here Jruby,non-negative
+todo should orphans really be deleted during the lock,negative
+todo mri just when nodes need this extralogic for ide consumers zero casenode statement should be implicitly nil,non-negative
+don Implementation deprecated method interface,non-negative
+todo not_allocatable_allocator can here but unclear how structures work with Marshalling confirm behavior and make sure this is properly jruby,non-negative
+object to_a obsolete match ruby hack to to_a goes away then this hack can also remove,negative
+Create todo Javadocs for class,non-negative
+"todo tests for infix operators, although not yet supported",non-negative
+parse the xml declaration pre xmldecl xml versioninfo codingdecl sddecl versioninfo version sddecl standalone ja standalone ja codingdecl coding qencoding pre are also significant of the code xml code and whitespace have already been read todo validation value standalone see parsetextdecl see checkencoding,non-negative
+todo the code that has this method from see output mechanically integrated tfmorris must be checked updated Autor Decki endi yayan politechnic Bandung Computer Department Method for changing the text message param newowner model element that should now hear,non-negative
+revisit remove this code save port value string instead of integer,non-negative
+this good idea to do,negative
+this clever handling of enumerators crashing the Doswitch,negative
+this the new better way to use classespath instead of sourcespath the code currently using the same class files directory these jar files,non-negative
+the next lines fix half the problem there better way,non-negative
+"todo this probably in connection with the sendent that sending the signal, but the association is not navigable that direction",negative
+xxx might also call thread stop,non-negative
+todo bob says should not listen here for addition and removal attributes this should be done figurattributescompartment,non-negative
+fixme due start motor is commented engine will always zero private standardjmeter motor,non-negative
+todo handle simultaneously writes correctly the client should lock,non-negative
+"todo mvw would not be better, this code would not overdo Starttexted editor mouse-clicked, but made this image uneditable stop from reacting key presses anyever this hacker abusing figtext f does not really supports double clicking fig trigger some action",negative
+fixme can be optimized for ieqlnode,non-negative
+"just note starteam has status for new, which implies that it's item your local machine, that not the repository are the elements that don't show that the starteam gui you would think that maybe want to check in the new elements not all cases steve cohen dec unfortunately the sdk really works and can actually see everything with status new, why can only check everything here without worrying about something to lose",negative
+good formtness rule for package check that the alias for imported element with an existing name section uml spec other types name conflicts namespace are checked link crnameconflict todo mvw alias the same other class name then this critic fires but the explanation and assistant are wrong,negative
+Workaround for Jruby mri not in this production for any reason,negative
+this delayed apology during drool and make stupid sounds,negative
+__x _note requires form evaluation that runs through the call stack,non-negative
+should expand this interface propertymapping,non-negative
+todo can restrict stored procedures,non-negative
+todo somehow add the newly created foreign key to the internal collection,non-negative
+Hack make sure that the newly created swt fonts with the same height are rendered the awt,negative
+add todo button power garbage collection,non-negative
+find the icon for given model element return the icon code null code there icon param value the model element todo this should not be used string matching classes this because this means that you know how to implement the model elements outside the model component,non-negative
+Todo throw illegal argumentException case variable zero,non-negative
+tbd can come with a better algorithm for choosing the default label function,non-negative
+todo bob says tabs that should listen to target changes register do not expect detail span lists and pass the event otherwise these tabs will always leave detail span tabtodotarget and tabprops currently listening directly,non-negative
+todo object was unnitialized proxy of these inefficient two square-selects,negative
+can use the proxy mechanism bsh this is the right interface,non-negative
+there are several variables declaration separate this variable fragment into separate declaration,non-negative
+todo give the right name,negative
+technically incorrect here need wrap zero values bsh primitive zero but which will generate this calling method that requires much for necessity here test for zero and return primitive zero,non-negative
+fixme this function requires documentation return boolean param xmlelement,non-negative
+Todo to handle filenames,non-negative
+use little trick to find out where argo is loaded by todo use different resource here argoini unused and outdated,non-negative
+todo attempt move the following code f,non-negative
+todo should come with a better name for the menu item,non-negative
+does not getfoldername does not getmessage getuid,negative
+todo process warnings set code and news success,non-negative
+assumed that each output jike stands for error warning xxx this right,non-negative
+todo should implement class samplelister,non-negative
+and his stereotypes Todo are stereotypes that are treated elsewhere,non-negative
+Not used,non-negative
+create empty but initialized instance uml provision return initialized uml permission instance todo required extra parameters specify the scope of the model in which the new element deprecated for tfmorris is to be created in renamed uml packageimport use link createpackageimport,non-negative
+single arg when but contain array know real literally array fixme this grosso way find out parser help similar yield argument passing expansion arguments would better,negative
+this covers the rare case-fall class names and thus the time fortunately only once per package name and serious people look into best practices,negative
+todo need a way to drive this from panel xml instead of hard coded test,negative
+todo fetch list languages from file changes language list must reflect resources package test java,non-negative
+sss fixme has added this correctly,non-negative
+Fixme missing complete tests for leap year,negative
+todo should do anything that throws deleted items this exception remove events skip for now tfm,non-negative
+"This would make sense, but does not work publicly int hashcode return propmap hashcode",negative
+eatm this could be better written single loop for the eobject case,non-negative
+"todo the literal here should test against retoken newline, which unfortunately more than single characters",negative
+"todo minimal update strategy would be better here to minimize work and burn events, but can better deprecate the method and manage force calls updates themselves as they usually just want to remove single element tfm",non-negative
+todo it option can save our argouml version,non-negative
+Why these here that see these java beans vetocapable chantelist vetocapable change java beans propertychangeevent,negative
+have to think about lazy initialization here jhm comparator new java text rulebasedcollator,non-negative
+"check string valid jmeter expression the current implementation accepts simply any string with valid expression todo improve, but continues true for",non-negative
+todo distinguish between delayed resolution and things that are and should be reported to be unresolved end load,non-negative

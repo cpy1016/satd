@@ -1,0 +1,191 @@
+Comment,Sentiment
+todo put these nil guards into tree bigger than want right now,non-negative
+todo link the signal,non-negative
+command uses the information provided from link defaultcommandreference execute itself todo remove iframemediator dependency author timo stich tstich users sourceforge net,non-negative
+todo this code manually processes the elementimports package but need check whether mdr already does something similar automatically part its namespace processing tfm,non-negative
+xxx what this for,non-negative
+todo allow user request the system parent,non-negative
+todo must override rubymodule pick constants,non-negative
+todo should save and restore the last positions the toolbars,non-negative
+this turned off temporarily there appears bug selectorutils matchpattern where recursive windows even pattern assertequals ffftfff results unix assertequals ffftffftfff results windows,negative
+worrying about proxies perhaps little bit overkill here,negative
+fixme not very efficient,negative
+todo ruby truncates string specific size here but our bytelist should handle this already,non-negative
+todo hookup with interbase spec and adjust these necessary,non-negative
+todo replace with proper exception,negative
+the jarfile already exists then whack and recreate should probably think more elegant way handle this that case errors don leave people worse off than when started,negative
+todo used exprnoparens was this needed,negative
+todo ruby does not seem care about invalid numeric mode values not sure ruby overflows here also,non-negative
+fixme formatters are not thread safe,negative
+fixme namespace empty namespace really,negative
+fixme got bunch npes when didn check for nulls here how,negative
+this class represents pool swimlanes for activity diagrams this exists only act the gef style encloser other nodes the same must placed entirely within outside the boundaries this fig but cannot intersect with the boundary todo there actual model element being represented here are inheriting lot behaviour from fignodemodelelement that don want require split fignodemodelelement separate the code that requires model element owner see issue remark mvw why not give owner instead the activitygraph the obvious candidate maybe the top state author mkl,non-negative
+fixme lose syntactical elements here and others like this,non-negative
+todo fix testcase assertequals filter result true result,non-negative
+todo dont use deprecated method,non-negative
+todo copy paste from sessionimpl pull,negative
+todo fix for nimbus laf,non-negative
+don generate private loosely typed fields note loose types aren currently parsed anyway,non-negative
+need some format checking here,non-negative
+this stupid and misleading but path not used anywhere except the above line and this done after the continue then will either hang forced duplicate inside the buffer null add finally clause you decide which one worse,negative
+doesn work depending the compression engine used compressed bytes may differ false errors would reported asserttrue file content mismatch file_utils contentequals project resolvefile expected asf logo huge tar project resolvefile asf logo huge tar,negative
+todo methods yet for getclassname todo method for newinstance using reverse classloader,non-negative
+have deal with assembly the programmer can writing little byte chunks for all know and must assemble complete records for writing review maybe this should tarbuffer could that help eliminate some the buffer copying,negative
+todo author fdietz replace with regular expression,non-negative
+todo better degrade lazy false uninstrumented,non-negative
+todo work progress here allow multiple details panes with different contents bob tarling,non-negative
+todo author karlpeder extend handling special entities restorespecialcharacters,non-negative
+todo probably worthwhile abstract and factor this chooser and directory stuff more file handling coming sure,non-negative
+todo ignore for now,non-negative
+todo test that surrogate value legal,non-negative
+todo actionstate callstate and subactivitystate have been replaced uml explicitly modeled actions,non-negative
+for now use the same renderer everyone else future change this use new instance renederer for this data type,non-negative
+should check for strict java here and use isjavaassignable instead,non-negative
+todo need enhance the index dialog allow specifying storage option for now just accept the default for the index access method valuesmap put indextype using btree,non-negative
+todo test mac keyboard accelerator changes done here mlivingstone shortcut key,non-negative
+todo author hubms have this flags until the speed the entitymanager improved,non-negative
+todo support multiple signers,non-negative
+todo the following handling multiselection just local solution for the fill color better find more general solution don know undoable this way thn,non-negative
+does the system support unc paths may need fix them later,non-negative
+forwards this event the tree model param element the modelelement added todo this shouldn public components desiring inform the explorer changes should send events,non-negative
+todo confirm expected args are irubyobject similar,non-negative
+todo break into main member types model diagram and other,non-negative
+this method nightmare,negative
+desired get fancy and use icons buttons instead text,negative
+todo mvw would not better this code would starttexteditor not overruling mouseclicked but made this fig not editable stop from reacting key presses anyhow this hack abusing figtext gef does not really support double clicking fig trigger some action,negative
+jdk workaround,negative
+make sure this defined parameter and check the incoming value type todo what should the actual exception type here,non-negative
+clone will produce correct type todo but why need clone the list,non-negative
+todo this can depend projectbrowser alternate below,negative
+todo complete this,non-negative
+__x __x __x end kludge __x __x __x,negative
+needs implement visualizer that testbeangui can find the correct gui class,non-negative
+todo allow the user specify ignore case preserve case,non-negative
+would probably refactor have logicparser builds tree simple expressions connected and not expressionparser translates from terms like foo foo bar foo bar baz sql terms like foos foos bar_id etc and pathexpressionparser which does much the same thing does now,non-negative
+todo performance critical method,non-negative
+todo figure out how this should set this was the reason for failures regarding index_op and subclass joins theta join dialects,non-negative
+load xmi file before any pgml files fixme the following loading the model before anything else due the zargo containing the profiles currently have removed this hack umlfilepersister and think should removed from here also,negative
+todo use these methods above,non-negative
+uml spec ambiguous english says association generalization but ocl only includes association model getfacade isageneralization,non-negative
+fixme add setbaseitemurlgenerator categoryurlgenerator boolean,non-negative
+where where has test case gone,negative
+todo move gef,non-negative
+here tweak the notify flag the plot that only one notification happens even though update multiple axes,non-negative
+__x _notes __x _this broken finds public but less specific methods over __x _non public but more specific ones __x _findmostspecficmethod needs rewritten eliminate __x _findaccessiblemethod should implement the findmostspecificmethod __x _that uses the publiconly flag findmostspecificmethod should also __x _operate two passes give standard java assignable matches priority __x _over extended bsh type matches,negative
+todo perhaps should additionally require that the incoming entity version equivalent the defined unsaved value,non-negative
+create index the key columns,non-negative
+todo this the best way this,non-negative
+technically incorrect here need wrap null values bsh primitive null however the this invokemethod will that much for need generate conditional here test for null and return primitive null,non-negative
+todo all this profile loading handling needs move someplace model subsystem probably,non-negative
+implement the recursion for getclassimpl,non-negative
+bug sql inconsistent with regard setting the current catalog you have database with periods spaces then some cases you must surround the catalog with quotes for example you have catalog named with spaces you must execute the following sql use with spaces however the same not always true for the jdbc api method connection setcatalog for some old versions microsoft drivers you must quote the catalog well but for newer versions the driver you must not quote the catalog here attempt use the unquoted version first then that fails will try quoting,non-negative
+add comment with the given string todo currently doc read only param text the property,non-negative
+listening only remove events does not work todo check this works now with new event pump tfm,non-negative
+need calculate this just fudging here for now,non-negative
+note incorrect here are using the hack bsh class manager that allows lookup base name need eliminate this limitation working through imports see notes class manager,negative
+first developer could use little help,negative
+fixme this attribute not used deprecate,non-negative
+todo concerned that folders will often return even should consider something exist even though access unauthorized forbidden,negative
+todo sort the list,non-negative
+modules are included with shim class must find that shim handle super appropriately,non-negative
+todo what want use equivalent here,non-negative
+hack start and end time all day event,negative
+todo terrible implementation,negative
+todo col add method databasemetadata that returns array objects for getbestrowidentifier for postgresql put this kludge the new function this way all the kludges are kept one place kludge for some dbs postgresql there actually pseudo column providing the rowid but the getbestrowidentifier function not implemented this kludge hardcodes the knowledge that specific dbs use specific pseudo column additionally you must create the table using with oid appended the create statement otherwise oid column not available default,negative
+non nls todo should this variable,non-negative
+fixme per the regionfactory class javadoc this constructor version should not necessary param props the configuration properties,non-negative
+ignored shouldn have been the project the place,non-negative
+not overloaded add method that guesses which signature use todo just adding first one right now add signature guessing logic,non-negative
+todo there option can use save our argouml version,non-negative
+wish could make this friendly only namespace,non-negative
+now know that this critic still valid what need figure out the corresponding item still valid the item replaced the name some offender has changed that affects its description the contents the list offenders has changed check that creating new todoitem and then verifying that looks exactly the same this really creates lot items that goes waste,negative
+todo when jdk the earliest jdk supported squirrel then remove the hardcoding the boolean data type,non-negative
+Not used,non-negative
+todo really need this transfer of old behavior,negative
+Delete file not valid file,non-negative
+rb_ary_push_m fixme whis this called push_m,non-negative
+todo make claim as soon as things like blockbodynodes get implicit zero,non-negative
+da columba his own logging handler should not use handler of the parent logger,non-negative
+this should be per instance,non-negative
+fixme this function requires documentation constructor param string name,negative
+"todo not sure that this correct could not find docs, as this",negative
+"sql server least needed, this fell after use strange",negative
+Correction of the correct annual calculation,non-negative
+This interface contains methods that retrieve objects that represent the different uml types. These objects use tokens that are used to create model elements. Some methods that exist are parts argouml that assume that the objects returned here are classes that should formalize that changing the return types tfm bob states that it can document such assumption argouml where they see org argouml model umlfactory buildconnection object object object object object see org argouml model umlfactory buildnode object,non-negative
+todo this should also not be done full test plan and which load fails,non-negative
+todo find a decent name before the documentation,negative
+Fixme formaters are not threadproof,negative
+If this is called the awt thread log message of this most likeable error,negative
+Set the target new todo this method never used what remove its intention,non-negative
+must add static block here,non-negative
+the constructor to do the name parameter for the icon and used for the tooltip makes the tooltip impossible param modeclass the next global editor mode param arg the name new argument for the new mode param value the value new argument for the new mode param name the name of the command that the tooltip text,negative
+Vulture thread will periodically erase dead entries Entries will also be deleted during put operations these designed cover the case in which many objects are created first followed limited put activity fixme disabled until resolution finalization problem,non-negative
+very subtle let this ensure physicallineisvisible extra line is added the scroll line number,non-negative
+light hack must ensure that the test class does not reset the previous call,negative
+todo optimization here would delete cascade and don't delete those statements the difficulty the order of the tables here the cascade attributes that receive persisters the table info here should really contain class representation define all the necessary attributes then array could then get these,non-negative
+add new pattern todo,non-negative
+don't generate private loose typed fields note loose types are currently parsed anyway,non-negative
+expression implements one of the combobox choose todo euml module project,non-negative
+"this stupid and misleading, but path nowhere used except the above line and done this after the continuation then either hang forced duplicate within the buffer zero add finally clause you decide which worse",negative
+"todo the above-mentioned statement also refreshes, if not shown terrified therefore not quite correct",non-negative
+"todo this next line safe what happens, there is only one comment border comment margin and single message",non-negative
+better to do lazy wrongly degraded uninstrumented,non-negative
+"todo deal with the optional attribute the join mapping this code assumes that optional defaults are true, because actually the fetch join code note works, that the actual correct handling of the optional reality here is actually more involved than this patch assumes to remind you that several join mappings associated with a single entity really need to happen some things that should be treated here primarily when handling multiple join really optional, whereby the entity root table would choose the driver table another option here, would use some not optional joined table, which would all be likely only with the help of the root table much simplifyr to add the columns according to each connected table the generated selection list would then use this when iterating the result set to determine whether all non-optional data would represent first thoughts that would best deal with this deal, would introduce new sequential sequential abstraction that would actually generate the persistent singletable and here would use the optional review",non-negative
+"for script example, the task changes other targets working very ugly the reference replaces runtime configurable",negative
+bingo attached should not normally be done here,negative
+todo implementation of the place for annotation,non-negative
+parse pattern in tokens knows someone more efficient using char than string charat adopted,non-negative
+workaround for jdk bug where the system is available gives too great value of this bug has been fixed jdk,non-negative
+two plugins offer the same class,negative
+todo author hubms have improved these flags until the speed of the entity manager,non-negative
+todo this logic could be worth in the model component offering similar grids the compound grid,non-negative
+fixme can be static,non-negative
+This duplicated test results information only time does not share the result better derive new class from test results and deal with,non-negative
+"todo must discard this some other exception type, but that too much change for the moment",non-negative
+todo allows the user to specify the sequence name for dialects that support auto-increment columns natively without using sequence trigger combo,non-negative
+Hack stick first interpreter that dissolves this function see comment type instance variable,negative
+"Simplify also the variables keep these variables synchronous with what is actually used if the clauses do not require this for reasons of accuracy, but only for performance reasons",non-negative
+todo replaces repeated substr at the top and bottom with more efficient method,negative
+brand new collection todo array can now lock objects with arrays,non-negative
+"Make sure that this defined parameter and check the incoming value type todo, what should be the actual exception type here",non-negative
+"Clone will produce correct type Todo, but why the list must clone",non-negative
+Index for position could probably save this more efficiently to award args over the end,non-negative
+"wrap nulls this bit cludge address deficiency of class generator, where not wrap nulls method delegated see class generator Java-Fix, which can then remove have generated only the code there",negative
+fixme if get jna need to write properly this errno,non-negative
+Utility feature locate the given string with the help of text and show the status bar the argouml window this feature used to enable the inline call later improvements possible to show help balloon todo work this one thing might improve show multiple lines param localized the given string and displayed,non-negative
+todo with task name here brittle user might overwrite this should probably change the class name instead,negative
+fixme remove method add toolbarpane,non-negative
+"todo if the earliest version supports the following line here scrollpane setwheelscrolling capable true the scroll wheel function important for easy operation, but the setwheelscrolling capable function not available java",non-negative
+plays a role that this sets the type correctly,non-negative
+todo must add storage options by adding the index dialog value card st_storage_option_key,non-negative
+todo hard coded jdbc odbc bridge jdk returns for nvarchar columns sql server tables,negative
+Add entry for this type Entity can ensure that all referenced entities have already been processed that this entity with the latest batch that get the batch number before adding the name to the list faster accurate number,non-negative
+todo move f,non-negative
+"__x _notes __x _this brough finds public, but less specific methods about __x _non public, but more specific __x _findmostspecficmethod needs rewritten __x _findaccessiblemethod should use the findmostspecific method __x _the uses the publicly flag findmostspecificmethod should also __x _operate two passes give standard java assignable matches priority __x _over extended bsh type matches",negative
+kludge lets everything work when rows are returned,negative
+does not appear yet,non-negative
+Do not make the user visible,negative
+"use the default visibility, the public todo centralize this knowledge see org argouml uml diagram abstractactionradiomenuitem valueoftarget java lang object",non-negative
+the best way to do this,non-negative
+Fixme logic required,non-negative
+todo warning line showing code containing variable error causes some problems of parser should definitely be much better,negative
+todo reconfigure exception treatment distinguish between errors that are possible due to incorrect input data and those that represent unexpected processing errors,non-negative
+Works only for Jedit plugins,non-negative
+stylepanel showing checkbox hides the stereotype todo Author mvw tigris org,non-negative
+todo think must ensure that the keys are actually cloned while the colors instances are always unchangeable they,non-negative
+"fixme this fairly rough should replace clean initialization, the package visible fields and ideally atomic probably with unchangeable structure all once lazy zero when groups defined",negative
+"note wrong here are allowed to work with the hack bsh class manager, the lookup base name required eliminate this restriction by importing see notes class manager",negative
+todo autor tstich something,non-negative
+don allow connections created from read only model element any other todo that should consider workaround only works that default place newcreated relations the namespace the exception the correct behaviors the presence read only elements really depend the type connection well the writingability both ends,negative
+todo finish marshalling all available features,non-negative
+Move argument check,non-negative
+"todo this bit actually called after all cascades, but since identity insert is called synchronously instead of asynchronous other actions",negative
+Ugly to do here,negative
+"Line comments The end notations are not part of the range annotation, without line comments of the end notations error",non-negative
+non nls todo should be this variable,non-negative
+for the mac screenbarmenus work this must be declared before an awt swing is not initialized to move init location because that is too late,non-negative
+Remove this chart from Existence Todo Move Gef,non-negative
+Fix me what the hell's going on,negative
+not overloaded add method that guesses which signature use todo only adding the first at the moment add signature guess logic,non-negative
+todo should claim this never happens before removing panels should control their own listeners,non-negative
+todo could keep good idea reference the color specified setpaint setcolor instead of new object called each time getpaint,non-negative
